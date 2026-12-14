@@ -1,0 +1,425 @@
+fdc_id,ndb_number,description,category,exact_aliases,approximate_aliases,confirm_aliases,ambiguous_aliases,suggested_aliases,portions
+321358,16158,"Hummus, commercial",Legumes and Legume Products,hummus|hummus commercial,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}, {""unit"": ""tablespoon"", ""modifier"": """", ""gram_weight"": 33.9}]"
+321360,100147,"Tomatoes, grape, raw",Vegetables and Vegetable Products,tomatoes grape raw,,,tomatoe|tomatoes,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 152.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}, {""unit"": ""tomatoes"", ""modifier"": """", ""gram_weight"": 49.7}]"
+321611,11056,"Beans, snap, green, canned, regular pack, drained solids",Vegetables and Vegetable Products,beans snap green canned regular pack drained solids,,,bean|beans,,"[{""unit"": ""cup"", ""modifier"": ""drained"", ""gram_weight"": 129.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+323121,7022,"Frankfurter, beef, unheated",Sausages and Luncheon Meats,frankfurter|frankfurter beef unheated,,,,,"[{""unit"": ""piece"", ""modifier"": """", ""gram_weight"": 48.6}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+323294,12563,"Nuts, almonds, dry roasted, with salt added",Nut and Seed Products,nuts almonds dry roasted with salt added,,,nut|nuts,,"[{""unit"": ""cup"", ""modifier"": ""whole"", ""gram_weight"": 135.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+323505,11233,"Kale, raw",Vegetables and Vegetable Products,kale raw,,,kale,,"[{""unit"": ""cup"", ""modifier"": ""pieces of ~1\"""", ""gram_weight"": 20.6}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+323604,1171,"Egg, whole, raw, frozen, pasteurized",Dairy and Egg Products,egg whole raw frozen pasteurized,,,egg|eggs,egg|eggs,"[{""unit"": ""oz"", ""modifier"": """", ""gram_weight"": 28.4}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 50.0}]"
+323697,1172,"Egg, white, raw, frozen, pasteurized",Dairy and Egg Products,egg white raw frozen pasteurized,,,egg|eggs,,"[{""unit"": ""oz"", ""modifier"": """", ""gram_weight"": 28.4}]"
+323793,1173,"Egg, white, dried",Dairy and Egg Products,egg white dried,,,egg|eggs,,"[{""unit"": ""cup"", ""modifier"": ""sifted"", ""gram_weight"": 107.0}, {""unit"": ""tablespoon"", ""modifier"": """", ""gram_weight"": 7.0}]"
+324317,11296,"Onion rings, breaded, par fried, frozen, prepared, heated in oven",Vegetables and Vegetable Products,onion ring|onion rings|onion rings breaded par fried frozen prepared heated in oven|ring|rings,,,onion,,"[{""unit"": ""piece"", ""modifier"": """", ""gram_weight"": 20.2}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+324653,11937,"Pickles, cucumber, dill or kosher dill",Vegetables and Vegetable Products,pickle|pickles|pickles cucumber dill or kosher dill,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}, {""unit"": ""spear"", ""modifier"": """", ""gram_weight"": 40.4}]"
+325036,1032,"Cheese, parmesan, grated",Dairy and Egg Products,cheese parmesan grated,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 5.0}, {""unit"": ""tablespoon"", ""modifier"": """", ""gram_weight"": 7.6}]"
+325198,1042,"Cheese, pasteurized process, American, vitamin D fortified",Dairy and Egg Products,cheese pasteurized process american vitamin d fortified,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}, {""unit"": ""slice"", ""modifier"": """", ""gram_weight"": 20.6}]"
+325287,9123,"Grapefruit juice, white, canned or bottled, unsweetened",Fruits and Fruit Juices,grapefruit juice white canned or bottled unsweetened,,,grapefruit|grapefruit juice|juice,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 257.0}]"
+325430,9236,"Peaches, yellow, raw",Fruits and Fruit Juices,peache|peaches|peaches yellow raw,,,,,"[{""unit"": ""cup"", ""modifier"": ""slices with skin"", ""gram_weight"": 154.0}, {""unit"": ""fruit"", ""modifier"": ""small (2-1/2\"" dia)"", ""gram_weight"": 147.0}, {""unit"": ""fruit"", ""modifier"": ""medium (2-2/3\"" dia)"", ""gram_weight"": 161.0}, {""unit"": ""fruit"", ""modifier"": ""large (2-3/4\"" dia)"", ""gram_weight"": 173.0}, {""unit"": ""fruit"", ""modifier"": ""extra large (3\"" dia)"", ""gram_weight"": 225.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}, {""unit"": ""serving"", ""modifier"": ""NLEA"", ""gram_weight"": 147.0}]"
+325524,12537,"Seeds, sunflower seed kernels, dry roasted, with salt added",Nut and Seed Products,seeds sunflower seed kernels dry roasted with salt added,,,seed|seeds,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 127.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+326196,11236,"Kale, frozen, cooked, boiled, drained, without salt",Vegetables and Vegetable Products,kale frozen cooked boiled drained without salt,,,kale,,"[{""unit"": ""cup"", ""modifier"": ""cooked"", ""gram_weight"": 118.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+326698,2046,"Mustard, prepared, yellow",Spices and Herbs,mustard|mustard prepared yellow,,,,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 249.0}, {""unit"": ""teaspoon"", ""modifier"": """", ""gram_weight"": 6.0}]"
+327046,9148,"Kiwifruit, green, raw",Fruits and Fruit Juices,kiwifruit|kiwifruit green raw,,,kiwifruit,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+327357,9191,"Nectarines, raw",Fruits and Fruit Juices,nectarine|nectarines|nectarines raw,,,,,"[{""unit"": ""cup"", ""modifier"": ""slices"", ""gram_weight"": 143.0}, {""unit"": ""each"", ""modifier"": ""2-1/3\"" dia"", ""gram_weight"": 129.0}, {""unit"": ""each"", ""modifier"": ""2-1/2\"" dia"", ""gram_weight"": 142.0}, {""unit"": ""each"", ""modifier"": ""2-3/4\"" dia"", ""gram_weight"": 156.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}, {""unit"": ""serving"", ""modifier"": ""NLEA"", ""gram_weight"": 140.0}]"
+328637,1009,"Cheese, cheddar",Dairy and Egg Products,cheese cheddar,,,cheese,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 105.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}, {""unit"": ""slice"", ""modifier"": """", ""gram_weight"": 17.0}]"
+328841,1015,"Cheese, cottage, lowfat, 2% milkfat",Dairy and Egg Products,cheese cottage lowfat 2 milkfat,,paneer,cheese,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 220.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 55.0}]"
+329370,1029,"Cheese, mozzarella, low moisture, part-skim",Dairy and Egg Products,cheese mozzarella low moisture part skim,,,cheese,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 86.2}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+329490,1133,"Egg, whole, dried",Dairy and Egg Products,egg whole dried,,,egg|eggs,,"[{""unit"": ""cup"", ""modifier"": ""sifted"", ""gram_weight"": 85.0}, {""unit"": ""oz"", ""modifier"": """", ""gram_weight"": 28.4}, {""unit"": ""tablespoon"", ""modifier"": """", ""gram_weight"": 5.0}]"
+329596,1126,"Egg, yolk, raw, frozen, pasteurized",Dairy and Egg Products,egg yolk raw frozen pasteurized,,,egg|eggs,,"[{""unit"": ""oz"", ""modifier"": """", ""gram_weight"": 28.4}]"
+329716,1137,"Egg, yolk, dried",Dairy and Egg Products,egg yolk dried,,,egg|eggs,,"[{""unit"": ""cup"", ""modifier"": ""sifted"", ""gram_weight"": 67.0}, {""unit"": ""oz"", ""modifier"": """", ""gram_weight"": 28.4}, {""unit"": ""tablespoon"", ""modifier"": """", ""gram_weight"": 4.0}]"
+330137,1256,"Yogurt, Greek, plain, nonfat",Dairy and Egg Products,yogurt greek plain nonfat,,,yogurt,,"[{""unit"": ""container"", ""modifier"": """", ""gram_weight"": 156.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 170.0}]"
+330415,1285,"Yogurt, Greek, strawberry, nonfat",Dairy and Egg Products,yogurt greek strawberry nonfat,,,yogurt,,"[{""unit"": ""container"", ""modifier"": ""5.3 oz"", ""gram_weight"": 150.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 170.0}]"
+330458,4047,"Oil, coconut",Fats and Oils,oil coconut,,,oil,,"[{""unit"": ""tablespoon"", ""modifier"": ""liquid oil"", ""gram_weight"": 11.6}]"
+331897,5671,"Chicken, broilers or fryers, drumstick, meat only, cooked, braised",Poultry Products,chicken broilers or fryers drumstick meat only cooked braised,,,chicken,,"[{""unit"": ""drumstick"", ""modifier"": ""without skin"", ""gram_weight"": 94.7}, {""unit"": ""drumstick"", ""modifier"": ""with skin"", ""gram_weight"": 104.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+331960,5746,"Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",Poultry Products,chicken broiler or fryers breast skinless boneless meat only cooked braised,,,chicken,,"[{""unit"": ""piece"", ""modifier"": """", ""gram_weight"": 174.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+332282,6931,"Sauce, pasta, spaghetti/marinara, ready-to-serve","Soups, Sauces, and Gravies",sauce pasta spaghetti marinara ready to serve,,,sauce,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 125.0}, {""unit"": ""serving"", ""modifier"": ""1/2 cup"", ""gram_weight"": 135.0}]"
+332397,7028,"Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",Sausages and Luncheon Meats,ham sliced pre packaged deli meat 96 fat free water added,,,ham,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}, {""unit"": ""slice"", ""modifier"": """", ""gram_weight"": 13.5}]"
+332791,9533,"Olives, green, Manzanilla, stuffed with pimiento",Fruits and Fruit Juices,olive|olives|olives green manzanilla stuffed with pimiento,,,,,"[{""unit"": ""olive"", ""modifier"": """", ""gram_weight"": 3.2}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 40.0}]"
+333008,100192,"Cookies, oatmeal, soft, with raisins",Baked Products,cookies|cookies oatmeal soft with raisins|cooky,,,,,"[{""unit"": ""cookie"", ""modifier"": """", ""gram_weight"": 27.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+333281,100193,"Tomatoes, canned, red, ripe, diced",Vegetables and Vegetable Products,tomatoes canned red ripe diced,,,tomatoe|tomatoes,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 245.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+333374,15033,"Fish, haddock, raw",Finfish and Shellfish Products,fish haddock raw,,,fish,,"[{""unit"": ""fillet"", ""modifier"": """", ""gram_weight"": 176.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 115.0}]"
+333476,15066,"Fish, pollock, raw",Finfish and Shellfish Products,fish pollock raw,,,fish,,"[{""unit"": ""fillet"", ""modifier"": """", ""gram_weight"": 177.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 115.0}]"
+334194,15121,"Fish, tuna, light, canned in water, drained solids",Finfish and Shellfish Products,fish tuna light canned in water drained solids,,,fish,,"[{""unit"": ""can"", ""modifier"": ""drained solids"", ""gram_weight"": 107.0}, {""unit"": ""can"", ""modifier"": ""total can contents"", ""gram_weight"": 142.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+334536,36602,"Restaurant, Chinese, fried rice, without meat",Restaurant Foods,restaurant chinese fried rice without meat,,,restaurant|rice,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 133.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+334628,36412,"Restaurant, Latino, tamale, pork",Restaurant Foods,restaurant latino tamale pork,,,restaurant,,"[{""unit"": ""piece"", ""modifier"": """", ""gram_weight"": 142.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+334720,36408,"Restaurant, Latino, pupusas con frijoles (pupusas, bean)",Restaurant Foods,restaurant latino pupusas con frijoles pupusas bean,,,restaurant,,"[{""unit"": ""piece"", ""modifier"": """", ""gram_weight"": 126.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+746758,23377,"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,beef loin tenderloin roast separable lean only boneless trimmed to 0 fat select cooked roasted,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}, {""unit"": ""roast"", ""modifier"": ""cooked"", ""gram_weight"": 462.0}]"
+746759,23385,"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,beef loin top loin steak boneless lip on separable lean only trimmed to 1 8 fat choice raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}, {""unit"": ""steak"", ""modifier"": ""raw"", ""gram_weight"": 284.0}]"
+746760,23362,"Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,beef round eye of round roast boneless separable lean only trimmed to 0 fat select raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}, {""unit"": ""roast"", ""modifier"": ""raw"", ""gram_weight"": 690.0}]"
+746761,23359,"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,beef round top round roast boneless separable lean only trimmed to 0 fat select raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}, {""unit"": ""roast"", ""modifier"": ""raw"", ""gram_weight"": 788.0}]"
+746762,13468,"Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8"" fat, select, raw",Beef Products,beef short loin porterhouse steak separable lean only trimmed to 1 8 fat select raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}, {""unit"": ""steak"", ""modifier"": ""raw"", ""gram_weight"": 525.0}]"
+746763,13236,"Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8"" fat, choice, cooked, grilled",Beef Products,beef short loin t bone steak bone in separable lean only trimmed to 1 8 fat choice cooked grilled,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}, {""unit"": ""steak"", ""modifier"": ""cooked"", ""gram_weight"": 360.0}]"
+746764,11130,"Carrots, frozen, unprepared",Vegetables and Vegetable Products,carrots frozen unprepared,,,carrot|carrots,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+746765,1227,"Cheese, dry white, queso seco",Dairy and Egg Products,cheese dry white queso seco,,,cheese,,"[{""unit"": ""cup"", ""modifier"": ""grated"", ""gram_weight"": 97.3}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+746766,1036,"Cheese, ricotta, whole milk",Dairy and Egg Products,cheese ricotta whole milk,,,cheese|milk,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 64.6}, {""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 129.0}, {""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 258.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 55.0}]"
+746767,1040,"Cheese, swiss",Dairy and Egg Products,cheese swiss,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}, {""unit"": ""slice"", ""modifier"": ""thin"", ""gram_weight"": 10.9}, {""unit"": ""slice"", ""modifier"": ""regular"", ""gram_weight"": 21.9}]"
+746768,9094,"Figs, dried, uncooked",Fruits and Fruit Juices,fig|figs|figs dried uncooked,,,,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 149.0}, {""unit"": ""each"", ""modifier"": """", ""gram_weight"": 8.4}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+746769,11251,"Lettuce, cos or romaine, raw",Vegetables and Vegetable Products,lettuce cos or romaine raw,,,lettuce,,"[{""unit"": ""bunch"", ""modifier"": """", ""gram_weight"": 581.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+746770,9181,"Melons, cantaloupe, raw",Fruits and Fruit Juices,melons cantaloupe raw,,,melon|melons,,"[{""unit"": ""cup"", ""modifier"": ""diced"", ""gram_weight"": 156.0}, {""unit"": ""cup"", ""modifier"": ""cubes"", ""gram_weight"": 160.0}, {""unit"": ""each"", ""modifier"": ""small (about 4-1/4\"" dia)"", ""gram_weight"": 441.0}, {""unit"": ""each"", ""modifier"": ""medium (about 5\"" dia)"", ""gram_weight"": 552.0}, {""unit"": ""each"", ""modifier"": ""large (about 6-1/2\"" dia)"", ""gram_weight"": 814.0}, {""unit"": ""pieces"", ""modifier"": ""balls"", ""gram_weight"": 138.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}, {""unit"": ""wedge"", ""modifier"": ""small (1/8 of small melon)"", ""gram_weight"": 55.0}, {""unit"": ""wedge"", ""modifier"": ""medium (1/8 of medium melon)"", ""gram_weight"": 69.0}, {""unit"": ""wedge"", ""modifier"": ""large (1/8 of large melon)"", ""gram_weight"": 102.0}]"
+746771,9202,"Oranges, raw, navels",Fruits and Fruit Juices,orange|oranges|oranges raw navels,,,orange,,"[{""unit"": ""cup"", ""modifier"": ""sections no membranes"", ""gram_weight"": 165.0}, {""unit"": ""each"", ""modifier"": ""2-7/8\"" dia"", ""gram_weight"": 140.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+746772,1082,"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,milk lowfat fluid 1 milkfat with added vitamin a and vitamin d,,,milk,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 246.0}]"
+746773,9412,"Pears, raw, bartlett",Fruits and Fruit Juices,pears|pears raw bartlett,,,pear,,"[{""unit"": ""cup"", ""modifier"": ""slices"", ""gram_weight"": 140.0}, {""unit"": ""each"", ""modifier"": ""small"", ""gram_weight"": 148.0}, {""unit"": ""each"", ""modifier"": ""medium"", ""gram_weight"": 178.0}, {""unit"": ""each"", ""modifier"": ""large"", ""gram_weight"": 230.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+746774,36622,"Restaurant, Chinese, sweet and sour pork",Restaurant Foods,restaurant chinese sweet and sour pork,,,restaurant,,"[{""unit"": ""order"", ""modifier"": """", ""gram_weight"": 611.0}, {""unit"": ""pieces"", ""modifier"": """", ""gram_weight"": 41.8}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 195.0}]"
+746775,2047,"Salt, table, iodized",Spices and Herbs,salt|salt table iodized,,,,,"[{""unit"": ""teaspoon"", ""modifier"": """", ""gram_weight"": 6.1}]"
+746776,1085,"Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",Dairy and Egg Products,milk nonfat fluid with added vitamin a and vitamin d fat free or skim,,,milk,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 246.0}]"
+746777,6164,"Sauce, salsa, ready-to-serve","Soups, Sauces, and Gravies",sauce salsa ready to serve,,,sauce,,"[{""unit"": ""tablespoon"", ""modifier"": """", ""gram_weight"": 35.7}]"
+746778,1079,"Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,milk reduced fat fluid 2 milkfat with added vitamin a and vitamin d,,,milk,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 245.0}]"
+746779,7954,"Sausage, breakfast sausage, beef, pre-cooked, unprepared",Sausages and Luncheon Meats,sausage breakfast sausage beef pre cooked unprepared,,,sausage,,"[{""unit"": ""link"", ""modifier"": """", ""gram_weight"": 18.6}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+746780,7089,"Sausage, Italian, pork, mild, cooked, pan-fried",Sausages and Luncheon Meats,sausage italian pork mild cooked pan fried,,,sausage,,"[{""unit"": ""link"", ""modifier"": ""medium"", ""gram_weight"": 86.6}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+746781,100173,"Sausage, pork, chorizo, link or ground, cooked, pan-fried",Sausages and Luncheon Meats,sausage pork chorizo link or ground cooked pan fried,,,sausage,,"[{""unit"": ""cup"", ""modifier"": ""ground"", ""gram_weight"": 185.0}, {""unit"": ""link"", ""modifier"": ""medium"", ""gram_weight"": 80.4}, {""unit"": ""link"", ""modifier"": ""long"", ""gram_weight"": 186.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+746782,1077,"Milk, whole, 3.25% milkfat, with added vitamin D",Dairy and Egg Products,milk whole 3 25 milkfat with added vitamin d,,,milk,milk,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 249.0}]"
+746783,7919,"Sausage, turkey, breakfast links, mild, raw",Sausages and Luncheon Meats,sausage turkey breakfast links mild raw,,,sausage,,"[{""unit"": ""link"", ""modifier"": """", ""gram_weight"": 27.9}, {""unit"": ""package"", ""modifier"": """", ""gram_weight"": 450.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+746784,19335,"Sugars, granulated",Sweets,sugar|sugars|sugars granulated,,,,,"[{""unit"": ""cup"", ""modifier"": """", ""gram_weight"": 188.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 8.0}, {""unit"": ""teaspoon"", ""modifier"": """", ""gram_weight"": 4.0}]"
+746785,5666,"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,turkey ground 93 lean 7 fat pan broiled crumbles,,,turkey,,"[{""unit"": ""paired cooked w"", ""modifier"": ""crumbles"", ""gram_weight"": 155.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+746952,7129,"Ham, sliced, restaurant",Pork Products,ham sliced restaurant,,,ham,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}, {""unit"": ""slice"", ""modifier"": """", ""gram_weight"": 16.2}]"
+747429,1062,"Cheese, American, restaurant",Dairy and Egg Products,cheese american restaurant,,,cheese,,"[{""unit"": ""slice"", ""modifier"": """", ""gram_weight"": 16.0}]"
+747430,16500,"Beans, Dry, Medium Red (0% moisture)",Legumes and Legume Products,beans dry medium red 0 moisture,,,bean|beans,,[]
+747431,16501,"Beans, Dry, Red (0% moisture)",Legumes and Legume Products,beans dry red 0 moisture,,,bean|beans,,[]
+747432,16502,"Beans, Dry, Flor de Mayo (0% moisture)",Legumes and Legume Products,beans dry flor de mayo 0 moisture,,,bean|beans,,[]
+747433,16503,"Beans, Dry, Brown (0% moisture)",Legumes and Legume Products,beans dry brown 0 moisture,,,bean|beans,,[]
+747434,16504,"Beans, Dry, Tan (0% moisture)",Legumes and Legume Products,beans dry tan 0 moisture,,,bean|beans,,[]
+747435,16505,"Beans, Dry, Light Tan (0% moisture)",Legumes and Legume Products,beans dry light tan 0 moisture,,,bean|beans,,[]
+747436,16506,"Beans, Dry, Carioca (0% moisture)",Legumes and Legume Products,beans dry carioca 0 moisture,,,bean|beans,,[]
+747437,16507,"Beans, Dry, Cranberry (0% moisture)",Legumes and Legume Products,beans dry cranberry 0 moisture,,,bean|beans,,[]
+747438,16508,"Beans, Dry, Light Red Kidney (0% moisture)",Legumes and Legume Products,beans dry light red kidney 0 moisture,,,bean|beans,,[]
+747439,16509,"Beans, Dry, Pink (0% moisture)",Legumes and Legume Products,beans dry pink 0 moisture,,,bean|beans,,[]
+747440,16510,"Beans, Dry, Dark Red Kidney (0% moisture)",Legumes and Legume Products,beans dry dark red kidney 0 moisture,,,bean|beans,,[]
+747441,16511,"Beans, Dry, Navy (0% moisture)",Legumes and Legume Products,beans dry navy 0 moisture,,,bean|beans,,[]
+747442,16512,"Beans, Dry, Small White (0% moisture)",Legumes and Legume Products,beans dry small white 0 moisture,,,bean|beans,,[]
+747443,16513,"Beans, Dry, Small Red (0% moisture)",Legumes and Legume Products,beans dry small red 0 moisture,,,bean|beans,,[]
+747444,16514,"Beans, Dry, Black (0% moisture)",Legumes and Legume Products,beans dry black 0 moisture,,,bean|beans,,[]
+747445,16515,"Beans, Dry, Pinto (0% moisture)",Legumes and Legume Products,beans dry pinto 0 moisture,,,bean|beans,,[]
+747446,16516,"Beans, Dry, Great Northern (0% moisture)",Legumes and Legume Products,beans dry great northern 0 moisture,,,bean|beans,,[]
+747447,11090,"Broccoli, raw",Vegetables and Vegetable Products,broccoli|broccoli raw,,,,,"[{""unit"": ""cup"", ""modifier"": ""chopped"", ""gram_weight"": 76.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+747693,11966,"Ketchup, restaurant",Vegetables and Vegetable Products,ketchup|ketchup restaurant,,,,,[]
+747997,1124,"Eggs, Grade A, Large, egg white",Dairy and Egg Products,eggs grade a large egg white,,,egg|eggs,,"[{""unit"": ""egg"", ""modifier"": ""white"", ""gram_weight"": 34.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 50.0}]"
+748236,1125,"Eggs, Grade A, Large, egg yolk",Dairy and Egg Products,eggs grade a large egg yolk,,,egg|eggs,,"[{""unit"": ""egg"", ""modifier"": ""yolk"", ""gram_weight"": 17.0}]"
+748278,4582,"Oil, canola",Fats and Oils,oil canola,,,oil,,"[{""unit"": ""milliliter"", ""modifier"": """", ""gram_weight"": 90.9}]"
+748323,4518,"Oil, corn",Fats and Oils,oil corn,,,oil,,"[{""unit"": ""milliliter"", ""modifier"": """", ""gram_weight"": 91.3}]"
+748366,4044,"Oil, soybean",Fats and Oils,oil soybean,,,oil,,"[{""unit"": ""milliliter"", ""modifier"": """", ""gram_weight"": 91.3}]"
+748608,4063,"Oil, olive, extra virgin",Fats and Oils,oil olive extra virgin,,,oil,,"[{""unit"": ""milliliter"", ""modifier"": """", ""gram_weight"": 90.7}]"
+748967,1123,"Eggs, Grade A, Large, egg whole",Dairy and Egg Products,eggs grade a large egg whole,,,egg|eggs,,"[{""unit"": ""egg"", ""modifier"": ""whole without shell"", ""gram_weight"": 50.3}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 50.0}]"
+749420,10896,"Pork, cured, bacon, cooked, restaurant",Pork Products,pork cured bacon cooked restaurant,,,pork,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}, {""unit"": ""slice"", ""modifier"": """", ""gram_weight"": 6.3}]"
+789828,1145,"Butter, stick, unsalted",Dairy and Egg Products,butter stick unsalted,,,butter,,[]
+789890,20081,"Flour, wheat, all-purpose, enriched, bleached",Cereal Grains and Pasta,flour wheat all purpose enriched bleached,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+789951,20581,"Flour, wheat, all-purpose, enriched, unbleached",Cereal Grains and Pasta,flour wheat all purpose enriched unbleached,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+790018,20481,"Flour, wheat, all-purpose, unenriched, unbleached",Cereal Grains and Pasta,flour wheat all purpose unenriched unbleached,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+790085,20080,"Flour, whole wheat, unenriched",Cereal Grains and Pasta,flour whole wheat unenriched,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+790146,20083,"Flour, bread, white, enriched, unbleached",Cereal Grains and Pasta,flour bread white enriched unbleached,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+790214,20061,"Flour, rice, white, unenriched",Cereal Grains and Pasta,flour rice white unenriched,,,flour|rice,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+790276,100251,"Flour, corn, yellow, fine meal, enriched",Cereal Grains and Pasta,flour corn yellow fine meal enriched,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+790508,1001,"Butter, stick, salted",Dairy and Egg Products,butter stick salted,,,butter,,[]
+790577,100252,"Onions, red, raw",Vegetables and Vegetable Products,onions red raw,,,onion|onions,,"[{""unit"": ""onion"", ""modifier"": ""Edible"", ""gram_weight"": 197.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+790646,100253,"Onions, yellow, raw",Vegetables and Vegetable Products,onions yellow raw,,,onion|onions,,"[{""unit"": ""onion"", ""modifier"": ""Edible"", ""gram_weight"": 143.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+1104647,11215,"Garlic, raw",Vegetables and Vegetable Products,garlic|garlic raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+1104705,16117,"Flour, soy, defatted",Legumes and Legume Products,flour soy defatted,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+1104766,16115,"Flour, soy, full-fat",Legumes and Legume Products,flour soy full fat,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+1104812,20090,"Flour, rice, brown",Cereal Grains and Pasta,flour rice brown,,,flour|rice,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+1104867,100257,"Flour, rice, glutinous",Cereal Grains and Pasta,flour rice glutinous,,,flour|rice,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+1104913,100256,"Flour, pastry, unenriched, unbleached",Cereal Grains and Pasta,flour pastry unenriched unbleached,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+1104962,100255,"Onions, white, raw",Vegetables and Vegetable Products,onions white raw,,,onion|onions,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+1105073,100254,"Bananas, overripe, raw",Fruits and Fruit Juices,bananas overripe raw,,,banana|bananas,,"[{""unit"": ""banana"", ""modifier"": ""Peeled"", ""gram_weight"": 110.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+1105314,9040,"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,bananas ripe and slightly ripe raw,,,banana|bananas,banana|bananas,"[{""unit"": ""banana"", ""modifier"": ""Peeled"", ""gram_weight"": 115.0}, {""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+1750339,9500,"Apples, red delicious, with skin, raw",Fruits and Fruit Juices,apples red delicious with skin raw,,,apple|apples,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+1750340,9504,"Apples, fuji, with skin, raw",Fruits and Fruit Juices,apples fuji with skin raw,,,apple|apples,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+1750341,9503,"Apples, gala, with skin, raw",Fruits and Fruit Juices,apples gala with skin raw,,,apple|apples,apple|apples,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+1750342,9502,"Apples, granny smith, with skin, raw",Fruits and Fruit Juices,apples granny smith with skin raw,,,apple|apples,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+1750343,9501,"Apples, honeycrisp, with skin, raw",Fruits and Fruit Juices,apples honeycrisp with skin raw,,,apple|apples,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+1750348,4042,"Oil, peanut",Fats and Oils,oil peanut,,,oil,,[]
+1750349,100262,"Oil, sunflower",Fats and Oils,oil sunflower,,,oil,,[]
+1750350,4511,"Oil, safflower",Fats and Oils,oil safflower,,,oil,,[]
+1750351,100258,"Oil, olive, extra light",Fats and Oils,oil olive extra light,,,oil,,[]
+1999626,100259,"Mushroom, lion's mane",Vegetables and Vegetable Products,mushroom lion s mane,,,mushroom,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+1999627,11987,"Mushroom, oyster",Vegetables and Vegetable Products,mushroom oyster,,,mushroom,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+1999628,11238,"Mushrooms, shiitake",Vegetables and Vegetable Products,mushrooms shiitake,,,mushroom|mushrooms,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+1999629,11260,"Mushrooms, white button",Vegetables and Vegetable Products,mushrooms white button,,,mushroom|mushrooms,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+1999630,16222,"Soy milk, unsweetened, plain, shelf stable",Legumes and Legume Products,soy milk unsweetened plain shelf stable,,,milk|soy|soy milk,,[]
+1999631,14091,"Almond milk, unsweetened, plain, shelf stable",Beverages,almond milk unsweetened plain shelf stable,,,almond|almond milk|milk,,[]
+1999632,100260,"Spinach, baby",Vegetables and Vegetable Products,spinach baby,,,spinach,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+1999633,11457,"Spinach, mature",Vegetables and Vegetable Products,spinach mature,,,spinach,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+1999634,100261,"Tomato, roma",Vegetables and Vegetable Products,tomato roma,,,tomato,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2003586,100268,"Flour, 00",Cereal Grains and Pasta,flour 00,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2003587,20140,"Flour, spelt, whole grain",Cereal Grains and Pasta,flour spelt whole grain,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2003588,100269,"Flour, semolina, coarse and semi-coarse",Cereal Grains and Pasta,flour semolina coarse and semi coarse,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2003589,100270,"Flour, semolina, fine",Cereal Grains and Pasta,flour semolina fine,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2003590,9400,"Apple juice, with added vitamin C, from concentrate, shelf stable",Fruits and Fruit Juices,apple juice|apple juice with added vitamin c from concentrate shelf stable,,,apple|apples|juice,,[]
+2003591,9209,"Orange juice, no pulp, not fortified, from concentrate, refrigerated",Fruits and Fruit Juices,orange juice no pulp not fortified from concentrate refrigerated,,,juice|orange|orange juice,,[]
+2003592,9130,"Grape juice, purple, with added vitamin C, from concentrate, shelf stable",Fruits and Fruit Juices,grape juice purple with added vitamin c from concentrate shelf stable,,,grape|grape juice|juice,,[]
+2003593,100266,"Grape juice, white, with added vitamin C, from concentrate, shelf stable",Fruits and Fruit Juices,grape juice white with added vitamin c from concentrate shelf stable,,,grape|grape juice|juice,,[]
+2003594,43382,"Cranberry juice, not fortified, from concentrate, shelf stable",Fruits and Fruit Juices,cranberry juice|cranberry juice not fortified from concentrate shelf stable,,,cranberry|juice,,[]
+2003595,100267,"Grapefruit juice, red, not fortified, not from concentrate, refrigerated",Fruits and Fruit Juices,grapefruit juice red not fortified not from concentrate refrigerated,,,grapefruit|grapefruit juice|juice,,[]
+2003596,11540,"Tomato juice, with added ingredients, from concentrate, shelf stable",Vegetables and Vegetable Products,tomato juice|tomato juice with added ingredients from concentrate shelf stable,,,juice|tomato,,[]
+2003597,9206,"Orange juice, no pulp, not fortified, not from concentrate, refrigerated",Fruits and Fruit Juices,orange juice no pulp not fortified not from concentrate refrigerated,,,juice|orange|orange juice,,[]
+2003598,11243,"Mushroom, portabella",Vegetables and Vegetable Products,mushroom portabella,,,mushroom,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2003599,100263,"Mushroom, king oyster",Vegetables and Vegetable Products,mushroom king oyster,,,mushroom,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2003600,11950,"Mushroom, enoki",Vegetables and Vegetable Products,mushroom enoki,,,mushroom,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2003601,11266,"Mushroom, crimini",Vegetables and Vegetable Products,mushroom crimini,,,mushroom,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2003602,11993,"Mushroom, maitake",Vegetables and Vegetable Products,mushroom maitake,,,mushroom,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2003603,100264,"Mushroom, beech",Vegetables and Vegetable Products,mushroom beech,,,mushroom,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2003604,100265,"Mushroom, pioppini",Vegetables and Vegetable Products,mushroom pioppini,,,mushroom,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2257044,100275,"Soy milk, sweetened, plain, refrigerated",Legumes and Legume Products,soy milk sweetened plain refrigerated,,,milk|soy|soy milk,,[]
+2257045,100276,"Almond milk, unsweetened, plain, refrigerated",Beverages,almond milk unsweetened plain refrigerated,,,almond|almond milk|milk,,[]
+2257046,100277,"Oat milk, unsweetened, plain, refrigerated",Beverages,oat milk|oat milk unsweetened plain refrigerated,,,milk|oat|oats,,[]
+2258586,11124,"Carrots, mature, raw",Vegetables and Vegetable Products,carrots mature raw,,,carrot|carrots,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2258587,11960,"Carrots, baby, raw",Vegetables and Vegetable Products,carrots baby raw,,,carrot|carrots,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2258588,11333,"Peppers, bell, green, raw",Vegetables and Vegetable Products,peppers bell green raw,,,pepper|peppers,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2258589,11951,"Peppers, bell, yellow, raw",Vegetables and Vegetable Products,peppers bell yellow raw,,,pepper|peppers,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2258590,11821,"Peppers, bell, red, raw",Vegetables and Vegetable Products,peppers bell red raw,,,pepper|peppers,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2258591,100278,"Peppers, bell, orange, raw",Vegetables and Vegetable Products,peppers bell orange raw,,,pepper|peppers,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2259792,1088,"Buttermilk, low fat",Dairy and Egg Products,buttermilk|buttermilk low fat,,,,,[]
+2259793,1116,"Yogurt, plain, whole milk",Dairy and Egg Products,yogurt plain whole milk,,,milk|yogurt,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 170.0}]"
+2259794,1293,"Yogurt, Greek, plain, whole milk",Dairy and Egg Products,yogurt greek plain whole milk,,,milk|yogurt,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 170.0}]"
+2259795,100272,"Cheese, parmesan, grated, refrigerated",Dairy and Egg Products,cheese parmesan grated refrigerated,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 5.0}]"
+2259796,1019,"Cheese, feta, whole milk, crumbled",Dairy and Egg Products,cheese feta whole milk crumbled,,,cheese|milk,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2261420,100273,"Flour, almond",Nut and Seed Products,flour almond,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 15.0}]"
+2261421,100274,"Flour, oat, whole grain",Cereal Grains and Pasta,flour oat whole grain,,,flour|oat|oats,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2261422,11413,"Flour, potato",Vegetables and Vegetable Products,flour potato,,,flour|potato,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2262072,16098,"Peanut butter, creamy",Legumes and Legume Products,,,,butter|peanut|peanut butter|peanut butter creamy,,[]
+2262073,100271,"Sesame butter, creamy",Nut and Seed Products,sesame|sesame butter|sesame butter creamy,,,butter,,[]
+2262074,12195,"Almond butter, creamy",Nut and Seed Products,almond butter|almond butter creamy,,,almond|butter,,[]
+2262075,12220,"Flaxseed, ground",Nut and Seed Products,flaxseed|flaxseed ground,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 15.0}]"
+2346384,1012,"Cottage cheese, full fat, large or small curd",Dairy and Egg Products,cottage cheese|cottage cheese full fat large or small curd,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+2346385,1017,"Cream cheese, full fat, block",Dairy and Egg Products,cream cheese|cream cheese full fat block,,,cheese|cream,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2346386,1053,"Cream, heavy",Dairy and Egg Products,cream heavy,,,cream,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 15.0}]"
+2346387,1056,"Cream, sour, full fat",Dairy and Egg Products,cream sour full fat,,,cream,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2346388,11252,"Lettuce, iceberg, raw",Vegetables and Vegetable Products,lettuce iceberg raw,,,lettuce,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2346389,100281,"Lettuce, romaine, green, raw",Vegetables and Vegetable Products,lettuce romaine green raw,,,lettuce,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2346390,11257,"Lettuce, leaf, red, raw",Vegetables and Vegetable Products,lettuce leaf red raw,,,lettuce,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2346391,11253,"Lettuce, leaf, green, raw",Vegetables and Vegetable Products,lettuce leaf green raw,,,lettuce,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2346392,12147,"Nuts, pine nuts, raw",Nut and Seed Products,nuts pine nuts raw,,,nut|nuts,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2346393,12061,"Nuts, almonds, whole, raw",Nut and Seed Products,nuts almonds whole raw,,,nut|nuts,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2346394,12155,"Nuts, walnuts, English, halves, raw",Nut and Seed Products,nuts walnuts english halves raw,,,nut|nuts,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2346395,12142,"Nuts, pecans, halves, raw",Nut and Seed Products,nuts pecans halves raw,,,nut|nuts,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2346396,20038,"Oats, whole grain, rolled, old fashioned",Cereal Grains and Pasta,oats whole grain rolled old fashioned,oatmeal,,oat|oats,oat|oats,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 40.0}]"
+2346397,100282,"Oats, whole grain, steel cut",Cereal Grains and Pasta,oats whole grain steel cut,,,oat|oats,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 40.0}]"
+2346398,9266,"Pineapple, raw",Fruits and Fruit Juices,pineapple|pineapple raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2346399,9070,"Cherries, sweet, dark red, raw",Fruits and Fruit Juices,cherries|cherries sweet dark red raw|cherry,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2346400,11052,"Beans, snap, green, raw",Vegetables and Vegetable Products,beans snap green raw,,,bean|beans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2346401,100283,"Potatoes, russet, without skin, raw",Vegetables and Vegetable Products,potatoes russet without skin raw,,,potato|potatoe|potatoes,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+2346402,100284,"Potatoes, red, without skin, raw",Vegetables and Vegetable Products,potatoes red without skin raw,,,potato|potatoe|potatoes,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+2346403,100285,"Potatoes, gold, without skin, raw",Vegetables and Vegetable Products,potatoes gold without skin raw,aloo,,potato|potatoe|potatoes,potato|potatoes,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+2346404,100286,"Sweet potatoes, orange flesh, without skin, raw",Vegetables and Vegetable Products,sweet potatoe|sweet potatoes|sweet potatoes orange flesh without skin raw,,,potato|potatoe|potatoes,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+2346405,11143,"Celery, raw",Vegetables and Vegetable Products,celery|celery raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2346406,11205,"Cucumber, with peel, raw",Vegetables and Vegetable Products,cucumber|cucumber with peel raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2346407,11109,"Cabbage, green, raw",Vegetables and Vegetable Products,cabbage green raw,,,cabbage,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2346408,11112,"Cabbage, red, raw",Vegetables and Vegetable Products,cabbage red raw,,,cabbage,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2346409,9316,"Strawberries, raw",Fruits and Fruit Juices,strawberries|strawberries raw|strawberry,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2346410,9302,"Raspberries, raw",Fruits and Fruit Juices,raspberries|raspberries raw|raspberry,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2346411,9050,"Blueberries, raw",Fruits and Fruit Juices,blueberries|blueberries raw|blueberry,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2346412,100279,"Grapes, red, seedless, raw",Fruits and Fruit Juices,grapes red seedless raw,,,grape|grapes,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2346413,100280,"Grapes, green, seedless, raw",Fruits and Fruit Juices,grapes green seedless raw,,,grape|grapes,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2346414,9401,"Applesauce, unsweetened, with added vitamin C",Fruits and Fruit Juices,applesauce|applesauce unsweetened with added vitamin c,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2512371,100287,"Flour, amaranth",Cereal Grains and Pasta,flour amaranth,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2512372,100288,"Flour, quinoa",Cereal Grains and Pasta,flour quinoa,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2512373,100289,"Flour, sorghum",Cereal Grains and Pasta,flour sorghum,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2512374,20011,"Flour, buckwheat",Cereal Grains and Pasta,flour buckwheat,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2512375,100290,"Flour, rye",Cereal Grains and Pasta,flour rye,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2512376,20130,"Flour, barley",Cereal Grains and Pasta,flour barley,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2512377,100291,"Flour, cassava",Vegetables and Vegetable Products,flour cassava,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2512378,20008,"Buckwheat, whole grain",Cereal Grains and Pasta,buckwheat whole grain,,,buckwheat,,[]
+2512379,20031,"Millet, whole grain",Cereal Grains and Pasta,millet whole grain,,,millet,,[]
+2512380,20036,"Rice, brown, long grain, unenriched, raw",Cereal Grains and Pasta,rice brown long grain unenriched raw,,,rice,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2512381,20444,"Rice, white, long grain, unenriched, raw",Cereal Grains and Pasta,rice white long grain unenriched raw,,,rice,rice,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2514743,23562,"Beef, ground, 90% lean meat / 10% fat, raw",Beef Products,beef ground 90 lean meat 10 fat raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2514744,23572,"Beef, ground, 80% lean meat / 20% fat, raw",Beef Products,beef ground 80 lean meat 20 fat raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2514745,10219,"Pork, ground, raw",Pork Products,pork ground raw,,,pork,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+2514746,5332,"Chicken, ground, with additives, raw",Poultry Products,chicken ground with additives raw,,,chicken,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2514747,5665,"Turkey, ground, 93% lean/ 7% fat, raw",Poultry Products,turkey ground 93 lean 7 fat raw,,,turkey,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2515373,100294,"Nuts, brazilnuts, raw",Nut and Seed Products,nuts brazilnuts raw,,,nut|nuts,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2515374,12087,"Nuts, cashew nuts, raw",Nut and Seed Products,nuts cashew nuts raw,,,nut|nuts,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2515375,12120,"Nuts, hazelnuts or filberts, raw",Nut and Seed Products,nuts hazelnuts or filberts raw,,,nut|nuts,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2515376,16087,"Peanuts, raw",Legumes and Legume Products,peanut|peanuts|peanuts raw,,,peanut,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2515377,100292,"Flour, chestnut",Nut and Seed Products,flour chestnut,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2515378,12131,"Nuts, macadamia nuts, raw",Nut and Seed Products,nuts macadamia nuts raw,,,nut|nuts,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2515379,12151,"Nuts, pistachio nuts, raw",Nut and Seed Products,nuts pistachio nuts raw,,,nut|nuts,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2515380,12014,"Seeds, pumpkin seeds (pepitas), raw",Nut and Seed Products,seeds pumpkin seeds pepitas raw,,,seed|seeds,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2515381,12036,"Seeds, sunflower seed, kernel, raw",Nut and Seed Products,seeds sunflower seed kernel raw,,,seed|seeds,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2515382,100293,"Flour, coconut",Nut and Seed Products,flour coconut,,,flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 15.0}]"
+2644281,100310,"Beans, cannellini, dry",Legumes and Legume Products,beans cannellini dry,,,bean|beans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 35.0}]"
+2644282,100311,"Chickpeas, (garbanzo beans, bengal gram), dry",Legumes and Legume Products,chickpeas garbanzo beans bengal gram dry,chana,,chickpea|chickpeas,chickpea|chickpeas,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 35.0}]"
+2644283,100312,"Lentils, dry",Legumes and Legume Products,lentil|lentils|lentils dry,daal|dal,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 35.0}]"
+2644284,100313,"Blackeye pea, dry",Legumes and Legume Products,blackeye pea dry,,,blackeye pea|pea,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 35.0}]"
+2644285,100314,"Beans, black, canned, sodium added, drained and rinsed",Legumes and Legume Products,beans black canned sodium added drained and rinsed,,,bean|beans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2644286,100315,"Beans, navy, canned, sodium added, drained and rinsed",Legumes and Legume Products,beans navy canned sodium added drained and rinsed,,,bean|beans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2644287,100316,"Beans, cannellini, canned, sodium added, drained and rinsed",Legumes and Legume Products,beans cannellini canned sodium added drained and rinsed,,,bean|beans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2644288,100317,"Chickpeas (garbanzo beans, bengal gram), canned, sodium added, drained and rinsed",Legumes and Legume Products,chickpea garbanzo bean|chickpeas garbanzo beans|chickpeas garbanzo beans bengal gram canned sodium added drained and rinsed|garbanzo,,,bean|beans|chickpea|chickpeas,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2644289,100318,"Beans, kidney, dark red, canned, sodium added, sugar added, drained and rinsed",Legumes and Legume Products,beans kidney dark red canned sodium added sugar added drained and rinsed,,,bean|beans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2644290,100319,"Beans, kidney, light red, canned, sodium added, sugar added, drained and rinsed",Legumes and Legume Products,beans kidney light red canned sodium added sugar added drained and rinsed,,,bean|beans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2644291,100320,"Peas, green, sweet, canned, sodium added, sugar added, drained and rinsed",Vegetables and Vegetable Products,pea|peas|peas green sweet canned sodium added sugar added drained and rinsed,,,pea,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2644292,100321,"Beans, pinto, canned, sodium added, drained and rinsed",Legumes and Legume Products,beans pinto canned sodium added drained and rinsed,,,bean|beans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2644293,100322,"Blackeye pea, canned, sodium added, drained and rinsed",Legumes and Legume Products,blackeye pea canned sodium added drained and rinsed,,,blackeye pea|pea,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2644294,100323,"Beans, great northern, canned, sodium added, drained and rinsed",Legumes and Legume Products,beans great northern canned sodium added drained and rinsed,,,bean|beans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2646168,100302,"Pork, loin, boneless, raw",Pork Products,pork loin boneless raw,,,pork,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+2646169,100303,"Pork, loin, tenderloin, boneless, raw",Pork Products,pork loin tenderloin boneless raw,,,pork,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+2646170,100304,"Chicken, breast, boneless, skinless, raw",Poultry Products,chicken breast boneless skinless raw,,,chicken,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2646171,100305,"Chicken, thigh, boneless, skinless, raw",Poultry Products,chicken thigh boneless skinless raw,,,chicken,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2646172,100306,"Beef, ribeye, steak, boneless, choice, raw",Beef Products,beef ribeye steak boneless choice raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2646173,100307,"Beef, round, top round, boneless, choice, raw",Beef Products,beef round top round boneless choice raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2646174,100308,"Beef, chuck, roast, boneless, choice, raw",Beef Products,beef chuck roast boneless choice raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2646175,100309,"Beef, flank, steak, boneless, choice, raw",Beef Products,beef flank steak boneless choice raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2647437,100295,"Yogurt, plain, nonfat",Dairy and Egg Products,yogurt plain nonfat,,,yogurt,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 170.0}]"
+2647438,100296,"Cheese, monterey jack, solid",Dairy and Egg Products,cheese monterey jack solid,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2647439,100297,"Cheese, pasteurized process cheese food or product, American, singles",Dairy and Egg Products,cheese pasteurized process cheese food or product american singles,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2647440,100298,"Cheese, provolone, sliced",Dairy and Egg Products,cheese provolone sliced,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2647441,100299,"Cheese, oaxaca, solid",Dairy and Egg Products,cheese oaxaca solid,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2647442,100300,"Cheese, queso fresco, solid",Dairy and Egg Products,cheese queso fresco solid,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2647443,100301,"Cheese, cotija, solid",Dairy and Egg Products,cheese cotija solid,,,cheese,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2684440,100324,"Fish, salmon, sockeye, wild caught, raw",Finfish and Shellfish Products,fish salmon sockeye wild caught raw,,,fish,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 115.0}]"
+2684441,15236,"Fish, salmon, Atlantic, farm raised, raw",Finfish and Shellfish Products,fish salmon atlantic farm raised raw,,,fish,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 115.0}]"
+2684442,100326,"Fish, tilapia, farm raised, raw",Finfish and Shellfish Products,fish tilapia farm raised raw,,,fish,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 115.0}]"
+2684443,100327,"Crustaceans, shrimp, farm raised, raw",Finfish and Shellfish Products,crustaceans shrimp farm raised raw,,,crustacean|crustaceans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 115.0}]"
+2684444,100328,"Fish, cod, Atlantic, wild caught, raw",Finfish and Shellfish Products,fish cod atlantic wild caught raw,,,fish,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 115.0}]"
+2684445,15234,"Fish, catfish, farm raised, raw",Finfish and Shellfish Products,fish catfish farm raised raw,,,fish,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 115.0}]"
+2684446,100330,"Crustaceans, crab, blue swimming, lump, pasteurized, refrigerated",Finfish and Shellfish Products,crustaceans crab blue swimming lump pasteurized refrigerated,,,crustacean|crustaceans,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685568,100331,"Squash, summer, green, zucchini, includes skin, raw",Vegetables and Vegetable Products,squash summer green zucchini includes skin raw,,,squash,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685569,100332,"Squash, summer, yellow, includes skin, raw",Vegetables and Vegetable Products,squash summer yellow includes skin raw,,,squash,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685570,11485,"Squash, winter, butternut, raw",Vegetables and Vegetable Products,squash winter butternut raw,,,squash,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685571,11482,"Squash, winter, acorn, raw",Vegetables and Vegetable Products,squash winter acorn raw,,,squash,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685572,11116,"Cabbage, bok choy, raw",Vegetables and Vegetable Products,cabbage bok choy raw,,,cabbage,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685573,11135,"Cauliflower, raw",Vegetables and Vegetable Products,cauliflower|cauliflower raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685574,11161,"Collards, raw",Vegetables and Vegetable Products,collard|collards|collards raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685575,11098,"Brussels sprouts, raw",Vegetables and Vegetable Products,brussel sprout|brussels|brussels sprouts|brussels sprouts raw|sprout|sprouts,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685576,11080,"Beets, raw",Vegetables and Vegetable Products,beet|beets|beets raw,,,beet,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685577,11209,"Eggplant, raw",Vegetables and Vegetable Products,eggplant|eggplant raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2685578,100341,"Tomatoes, whole, canned, solids and liquids, with salt added",Vegetables and Vegetable Products,tomatoes whole canned solids and liquids with salt added,,,tomatoe|tomatoes,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2685579,100342,"Tomato, sauce, canned, with salt added",Vegetables and Vegetable Products,tomato sauce canned with salt added,,,tomato,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2685580,11546,"Tomato, paste, canned, without salt added",Vegetables and Vegetable Products,tomato paste canned without salt added,,,tomato,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2685581,11693,"Tomatoes, crushed, canned",Vegetables and Vegetable Products,tomatoes crushed canned,,,tomatoe|tomatoes,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2685582,100345,"Tomato, puree, canned",Vegetables and Vegetable Products,tomato puree canned,,,tomato,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 130.0}]"
+2710815,9021,"Apricot, with skin, raw",Fruits and Fruit Juices,apricot|apricot with skin raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710816,9184,"Melons, honeydew, raw",Fruits and Fruit Juices,melons honeydew raw,,,melon|melons,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710817,9277,"Plantains, ripe, raw",Fruits and Fruit Juices,plantains ripe raw,,,plantain|plantains,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710818,9542,"Plantains, underripe, raw",Fruits and Fruit Juices,plantains underripe raw,,,plantain|plantains,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710819,12006,"Chia seeds, dry, raw",Cereal Grains and Pasta,chia|chia seed|chia seeds|chia seeds dry raw,,,seed|seeds,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710820,20012,"Bulgur, dry, raw",Cereal Grains and Pasta,bulgur|bulgur dry raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710821,20088,"Wild rice, dry, raw",Cereal Grains and Pasta,wild|wild rice|wild rice dry raw,,,rice,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710822,100346,"Arugula, baby, raw",Vegetables and Vegetable Products,arugula|arugula baby raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2710823,100347,"Asparagus, green, raw",Vegetables and Vegetable Products,asparagus|asparagus green raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2710824,100348,"Avocado, Hass, peeled, raw",Fruits and Fruit Juices,avocado|avocado hass peeled raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710825,100349,"Rice, black, unenriched, raw",Cereal Grains and Pasta,rice black unenriched raw,,,rice,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710826,100350,"Corn, sweet, yellow and white kernels,  fresh, raw",Vegetables and Vegetable Products,corn sweet yellow and white kernels fresh raw,,,corn,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2710827,100351,"Einkorn, grain, dry, raw",Cereal Grains and Pasta,einkorn|einkorn grain dry raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710828,100352,"Farro, pearled, dry, raw",Cereal Grains and Pasta,farro|farro pearled dry raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710829,100353,"Fonio, grain, dry, raw",Cereal Grains and Pasta,fonio|fonio grain dry raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710830,100356,"Khorasan, grain, dry, raw",Cereal Grains and Pasta,khorasan grain dry raw,,,khorasan,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710831,100357,"Kiwifruit (kiwi), green, peeled, raw",Fruits and Fruit Juices,kiwi|kiwifruit kiwi|kiwifruit kiwi green peeled raw,,,kiwifruit,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710832,100358,"Mandarin, seedless, peeled, raw",Fruits and Fruit Juices,mandarin|mandarin seedless peeled raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710833,100359,"Mango, Tommy Atkins, peeled, raw",Fruits and Fruit Juices,mango tommy atkins peeled raw,,,mango,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710834,100360,"Mango, Ataulfo, peeled, raw",Fruits and Fruit Juices,mango ataulfo peeled raw,,,mango,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710835,100361,"Corn flour, masa harina, white or yellow, dry, raw",Cereal Grains and Pasta,corn flour|corn flour masa harina white or yellow dry raw,,,corn|flour,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2710836,9415,"Pear, Anjou, green, with skin, raw",Fruits and Fruit Juices,pear anjou green with skin raw,,,pear,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710837,100363,"Plum, black, with skin, raw",Fruits and Fruit Juices,plum black with skin raw,,,plum,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2710838,100364,"Rice, red, unenriched, dry, raw",Cereal Grains and Pasta,rice red unenriched dry raw,,,rice,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710839,100365,"Sorghum bran, white, unenriched, dry, raw",Cereal Grains and Pasta,bran|sorghum bran|sorghum bran white unenriched dry raw,,,sorghum,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710840,100366,"Sorghum flour, white, pearled, unenriched, dry, raw",Cereal Grains and Pasta,sorghum flour|sorghum flour white pearled unenriched dry raw,,,flour|sorghum,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 30.0}]"
+2710841,100367,"Sorghum grain, white, pearled, unenriched, dry, raw",Cereal Grains and Pasta,sorghum grain|sorghum grain white pearled unenriched dry raw,,,sorghum,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710842,100368,"Sorghum, whole grain, white, dry, raw",Cereal Grains and Pasta,sorghum whole grain white dry raw,,,sorghum,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 45.0}]"
+2710843,100371,"Plantains, overripe, raw",Fruits and Fruit Juices,plantains overripe raw,,,plantain|plantains,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2727566,100372,"Chicken, drumstick, meat and skin, raw",Poultry Products,chicken drumstick meat and skin raw,,,chicken,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2727567,100373,"Chicken, thigh, meat and skin, raw",Poultry Products,chicken thigh meat and skin raw,,,chicken,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2727568,100374,"Chicken, wing, meat and skin, raw",Poultry Products,chicken wing meat and skin raw,,,chicken,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2727569,100375,"Chicken, breast, meat and skin, raw",Poultry Products,chicken breast meat and skin raw,,,chicken,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2727570,17224,"Lamb, ground, raw","Lamb, Veal, and Game Products",lamb|lamb ground raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2727571,100376,"Bison, ground, raw","Lamb, Veal, and Game Products",bison|bison ground raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2727572,100377,"Beef, short loin (NY strip steak), raw",Beef Products,beef short loin ny strip steak raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2727573,100378,"Beef, tenderloin steak, raw",Beef Products,beef tenderloin steak raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2727574,100379,"Beef, top sirloin steak, raw",Beef Products,beef top sirloin steak raw,,,beef,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 114.0}]"
+2727575,100380,"Pork, chop, center cut, raw",Pork Products,pork chop center cut raw,,,pork,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 110.0}]"
+2727576,100381,"Pork, belly, with skin, raw",Pork Products,pork belly with skin raw,,,pork,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 26.0}]"
+2727577,100382,"Pawpaw, peeled, seeded, raw",Fruits and Fruit Juices,pawpaw|pawpaw peeled seeded raw,,,,,[]
+2727578,100385,"Squash, pie pumpkin, peeled, seeded, raw",Vegetables and Vegetable Products,squash pie pumpkin peeled seeded raw,,,squash,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2727579,100386,"Squash, spaghetti, peeled, seeded, raw",Vegetables and Vegetable Products,squash spaghetti peeled seeded raw,,,squash,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2727580,100387,"Rutabaga, peeled, raw",Vegetables and Vegetable Products,rutabaga|rutabaga peeled raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2727581,9042,"Blackberries, raw",Fruits and Fruit Juices,blackberries|blackberries raw|blackberry,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 140.0}]"
+2727582,100388,"Tomatillos, dehusked, raw",Vegetables and Vegetable Products,tomatillo|tomatillos|tomatillos dehusked raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2727583,100389,"Cabbage, napa, leaf, destemmed, raw",Vegetables and Vegetable Products,cabbage napa leaf destemmed raw,,,cabbage,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2727584,100390,"Leeks, bulb and greens, root removed, raw",Vegetables and Vegetable Products,leek|leeks|leeks bulb and greens root removed raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2727585,100391,"Green onion, (scallion), bulb and greens, root removed, raw",Vegetables and Vegetable Products,green onion|green onion scallion bulb and greens root removed raw,,,onion,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2727586,100392,"Shallots, bulb, peeled, root removed, raw",Vegetables and Vegetable Products,shallot|shallots|shallots bulb peeled root removed raw,,,,,"[{""unit"": ""racc"", ""modifier"": """", ""gram_weight"": 85.0}]"
+2727587,100393,"Juice, prune, shelf-stable",Fruits and Fruit Juices,juice prune shelf stable,,,juice,,[]
+2727588,100394,"Juice, pomegranate, from concentrate, shelf-stable",Fruits and Fruit Juices,juice pomegranate from concentrate shelf stable,,,juice,,[]
+2727589,100395,"Juice, tart cherry, from concentrate, shelf-stable",Fruits and Fruit Juices,juice tart cherry from concentrate shelf stable,,,juice,,[]
+2747652,100412,"Anchovies, canned in olive oil, with salt, drained",Finfish and Shellfish Products,anchovies|anchovies canned in olive oil with salt drained|anchovy,,,,,[]
+2747653,11086,"Beet greens, raw",Vegetables and Vegetable Products,beet green|beet greens|beet greens raw|green|greens,,,beet,,[]
+2747654,100406,"Cod, Pacific or Alaskan, frozen, wild caught",Finfish and Shellfish Products,cod|cod pacific or alaskan frozen wild caught,,,,,[]
+2747655,11957,"Fennel, bulb, raw",Vegetables and Vegetable Products,fennel|fennel bulb raw,,,,,[]
+2747656,100407,"Halibut, frozen, wild caught",Finfish and Shellfish Products,halibut|halibut frozen wild caught,,,,,[]
+2747657,100411,"Lobster, tail only, frozen, wild caught",Finfish and Shellfish Products,lobster|lobster tail only frozen wild caught,,,,,[]
+2747658,100401,"Mahi mahi, frozen, wild caught",Finfish and Shellfish Products,mahi|mahi mahi|mahi mahi frozen wild caught,,,,,[]
+2747659,11298,"Parsnips, raw",Vegetables and Vegetable Products,parsnip|parsnips|parsnips raw,,,,,[]
+2747660,100396,"Peppers, banana or Hungarian wax, seeded, raw",Vegetables and Vegetable Products,peppers banana or hungarian wax seeded raw,,,banana|bananas|pepper|peppers,,[]
+2747661,100397,"Peppers, jalapeno, seeded, raw",Vegetables and Vegetable Products,peppers jalapeno seeded raw,,,pepper|peppers,,[]
+2747662,100398,"Peppers, poblano, seeded, raw",Vegetables and Vegetable Products,peppers poblano seeded raw,,,pepper|peppers,,[]
+2747663,100399,"Peppers, serrano, seeded, raw",Vegetables and Vegetable Products,peppers serrano seeded raw,,,pepper|peppers,,[]
+2747664,11952,"Radicchio, raw",Vegetables and Vegetable Products,radicchio|radicchio raw,,,,,[]
+2747665,100400,"Radishes, red, raw",Vegetables and Vegetable Products,radishe|radishes|radishes red raw,,,,,[]
+2747666,100409,"Scallops, bay, Patagonian, frozen, wild caught",Finfish and Shellfish Products,scallops bay patagonian frozen wild caught,,,scallop|scallops,,[]
+2747667,100408,"Scallops, sea, frozen, wild caught",Finfish and Shellfish Products,scallops sea frozen wild caught,,,scallop|scallops,,[]
+2747668,100405,"Sea bass, Chilean, frozen, wild caught",Finfish and Shellfish Products,bass|sea|sea bass|sea bass chilean frozen wild caught,,,,,[]
+2747669,100404,"Snapper, frozen, wild caught",Finfish and Shellfish Products,snapper|snapper frozen wild caught,,,,,[]
+2747670,100410,"Snow crab, legs only, frozen  ",Finfish and Shellfish Products,crab|snow|snow crab|snow crab legs only frozen,,,,,[]
+2747671,100403,"Squid (calamari), frozen, tubes only",Finfish and Shellfish Products,calamari|squid|squid calamari|squid calamari frozen tubes only,,,,,[]
+2747672,100402,"Swordfish, frozen, wild caught",Finfish and Shellfish Products,swordfish|swordfish frozen wild caught,,,,,[]
+2747673,100413,"Tuna, ahi or yellowfin, frozen, wild caught",Finfish and Shellfish Products,tuna|tuna ahi or yellowfin frozen wild caught,,,,,[]
+2747674,11564,"Turnips, raw",Vegetables and Vegetable Products,turnip|turnips|turnips raw,,,,,[]
+2747675,100383,"Watermelon, seedless, flesh only, raw",Fruits and Fruit Juices,watermelon seedless flesh only raw,,,watermelon,,[]
+2747676,100384,"Watermelon, seedless, rind only, raw",Fruits and Fruit Juices,watermelon seedless rind only raw,,,watermelon,,[]
+2758975,100414,"Rhubarb, stalk, raw",Fruits and Fruit Juices,rhubarb|rhubarb stalk raw,,,,,[]
+2758976,9079,"Cranberries, dried, sweetened",Fruits and Fruit Juices,cranberries|cranberries dried sweetened|cranberry,,,cranberry,,[]
+2758977,100415,"Grapefruit, raw",Fruits and Fruit Juices,grapefruit|grapefruit raw,,,grapefruit,,[]
+2758978,9291,"Plums, dried (prunes), uncooked",Fruits and Fruit Juices,plums|plums dried prunes uncooked,,,plum,,[]
+2758979,9297,"Raisins, golden, seedless",Fruits and Fruit Juices,raisins golden seedless,,,raisin|raisins,,[]
+2758980,9298,"Raisins, dark, seedless",Fruits and Fruit Juices,raisins dark seedless,,,raisin|raisins,,[]
+2758981,11212,"Edamame, frozen, prepared",Vegetables and Vegetable Products,edamame|edamame frozen prepared,,,,,[]
+2758982,16009,"Baked beans, Original, canned, with pork",Legumes and Legume Products,baked bean|baked beans|baked beans original canned with pork,,,bean|beans,,[]
+2758983,16006,"Beans, baked, canned, vegetarian",Legumes and Legume Products,beans baked canned vegetarian,,,bean|beans,,[]
+2758984,100416,"Refried beans, canned (pinto)",Legumes and Legume Products,refried beans canned pinto,,,bean|beans|refried|refried bean|refried beans,,[]
+2758985,16171,"Refried beans, canned, vegetarian",Legumes and Legume Products,refried beans canned vegetarian,,,bean|beans|refried|refried bean|refried beans,,[]
+2758986,100417,"Mayonnaise, Regular",Fats and Oils,mayonnaise|mayonnaise regular,,,,,[]
+2758987,4114,"Salad dressing, Italian dressing, commercial, regular",Fats and Oils,salad|salad dressing|salad dressing italian dressing commercial regular,,,dressing,,[]
+2758988,4639,"Dressing, Ranch",Fats and Oils,dressing|dressing ranch,,,dressing,,[]
+2758989,16167,"Peanut butter, Creamy",Legumes and Legume Products,,,,butter|peanut|peanut butter|peanut butter creamy,,[]
+2758990,1095,Sweetened condensed milk,Dairy and Egg Products,condensed|sweetened|sweetened condensed milk,,,milk,,[]
+2758991,7007,"Bologna, beef",Sausages and Luncheon Meats,bologna beef,,,bologna,,[]
+2758992,100418,"Bologna, classic",Sausages and Luncheon Meats,bologna classic,,,bologna,,[]
+2758993,18069,"Bread, white, commercial",Baked Products,bread white commercial,,,bread,,[]
+2758994,18075,"Bread, 100% whole wheat, commercial",Baked Products,bread 100 whole wheat commercial,,chapati|roti,bread,,[]
+2758995,28397,"Bread, mulitgrain, commercial",Baked Products,bread mulitgrain commercial,,,bread,,[]
+2758996,18970,"Tortilla, wheat flour, shelf stable",Baked Products,tortilla wheat flour shelf stable,,,tortilla,,[]
+2758997,18363,"Tortilla, corn, shelf stable",Baked Products,tortilla corn shelf stable,,,tortilla,,[]
+2758998,100419,"Pasta, dry, enriched, spaghetti",Cereal Grains and Pasta,pasta dry enriched spaghetti,,,pasta,,[]
+2759000,100420,"Pasta, dry, whole grain, spaghetti ",Cereal Grains and Pasta,pasta dry whole grain spaghetti,,,pasta,,[]
+2759001,100421,"Lunchmeat, turkey, oven roasted, sliced",Sausages and Luncheon Meats,lunchmeat turkey oven roasted sliced,,,lunchmeat,,[]
+2759002,100422,"Lunchmeat, ham, black forest, sliced",Sausages and Luncheon Meats,lunchmeat ham black forest sliced,,,lunchmeat,,[]
+2759003,7043,"Lunchmeat, roast beef, sliced, prepackaged",Sausages and Luncheon Meats,lunchmeat roast beef sliced prepackaged,,,lunchmeat,,[]
+2759004,100423,"Lunchmeat, chicken breast, sliced",Sausages and Luncheon Meats,lunchmeat chicken breast sliced,,,lunchmeat,,[]
+2759005,100424,"Salami, hard, sliced",Sausages and Luncheon Meats,salami|salami hard sliced,,,,,[]
+2759006,7057,"Pepperoni, beef and pork, sliced",Sausages and Luncheon Meats,pepperoni|pepperoni beef and pork sliced,,,,,[]
+2768188,15266,"Alaska Pollock, raw",Finfish and Shellfish Products,alaska pollock|alaska pollock raw|pollock,,,,,[]
+2779240,100449,"Sorghum, puffed, organic",Cereal Grains and Pasta,sorghum puffed organic,,,sorghum,,[]
+2779241,100444,"Quinoa, puffed, organic",Cereal Grains and Pasta,quinoa puffed organic,,,quinoa,,[]
+2779242,100440,"Mushroom corn, puffed, organic",Cereal Grains and Pasta,mushroom corn|mushroom corn puffed organic,,,corn|mushroom,,[]
+2779243,100439,"Millet, puffed, organic",Cereal Grains and Pasta,millet puffed organic,,,millet,,[]
+2779244,100436,"Khorasan, puffed, organic",Cereal Grains and Pasta,khorasan puffed organic,,,khorasan,,[]
+2779245,100434,"Kamut, puffed, organic",Cereal Grains and Pasta,kamut|kamut puffed organic,,,,,[]
+2779246,100452,"Winter wheat, hard red, puffed, organic",Cereal Grains and Pasta,winter|winter wheat|winter wheat hard red puffed organic,,,wheat,,[]
+2779247,100430,"Buckwheat, puffed, organic",Cereal Grains and Pasta,buckwheat puffed organic,,,buckwheat,,[]
+2779248,100429,"Brown rice, puffed, organic",Cereal Grains and Pasta,brown rice puffed organic,,,brown rice|rice,,[]
+2779249,100426,"Amaranth, puffed, organic",Cereal Grains and Pasta,amaranth puffed organic,,,amaranth,,[]
+2779250,100445,"Rice, white, puffed",Cereal Grains and Pasta,rice white puffed,,,rice,,[]
+2779251,100448,"Sorghum, puffed",Cereal Grains and Pasta,sorghum puffed,,,sorghum,,[]
+2779252,100443,"Quinoa, puffed",Cereal Grains and Pasta,quinoa puffed,,,quinoa,,[]
+2779253,100441,"Oats, puffed",Cereal Grains and Pasta,oats puffed,,,oat|oats,,[]
+2779254,100450,"Wheat, durum, puffed",Cereal Grains and Pasta,wheat|wheat durum puffed,,,wheat,,[]
+2779255,100432,"Chickpeas, puffed",Cereal Grains and Pasta,chickpeas puffed,,,chickpea|chickpeas,,[]
+2779256,100428,"Brown rice, puffed",Cereal Grains and Pasta,brown rice puffed,,,brown rice|rice,,[]
+2779257,43483,"Millet, puffed",Cereal Grains and Pasta,millet puffed,,,millet,,[]
+2779258,100447,"Sorghum, flour, pre-gelatinized, organic",Cereal Grains and Pasta,sorghum flour pre gelatinized organic,,,sorghum,,[]
+2779259,100442,"Quinoa flour, pre-gelatinized, organic",Cereal Grains and Pasta,quinoa flour|quinoa flour pre gelatinized organic,,,flour|quinoa,,[]
+2779260,100438,"Millet, flour, pre-gelatinized, organic",Cereal Grains and Pasta,millet flour pre gelatinized organic,,,millet,,[]
+2779261,100427,"Brown rice, flour, coarse ground, pre-gelatinized, organic",Cereal Grains and Pasta,brown rice flour coarse ground pre gelatinized organic,,,brown rice|rice,,[]
+2779262,100425,"Amaranth, flour, pre-gelatinized, organic",Cereal Grains and Pasta,amaranth flour pre gelatinized organic,,,amaranth,,[]
+2779263,100451,"White rice, flour, pre-gelatinized",Cereal Grains and Pasta,white rice|white rice flour pre gelatinized,,,rice,,[]
+2779264,100446,"Sorghum, flour, pre-gelatinized",Cereal Grains and Pasta,sorghum flour pre gelatinized,,,sorghum,,[]
+2779265,100437,"Millet, flour, pre-gelatinized",Cereal Grains and Pasta,millet flour pre gelatinized,,,millet,,[]
+2779266,100433,"Corn, flour, pre-gelatinized",Cereal Grains and Pasta,corn flour pre gelatinized,,,corn,,[]
+2779267,100431,"Chickpea flour, pre-gelatinized",Cereal Grains and Pasta,chickpea flour|chickpea flour pre gelatinized,,,chickpea|chickpeas|flour,,[]
+2779268,100435,"Kernza flour, pre-gelatinized",Cereal Grains and Pasta,kernza|kernza flour|kernza flour pre gelatinized,,,flour,,[]

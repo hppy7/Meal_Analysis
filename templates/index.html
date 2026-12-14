@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriAI — Premium Health Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        charcoal: { DEFAULT: '#0B1220', deep: '#070D17' },
+                        surface: { DEFAULT: '#111827', raised: '#1F2937' },
+                        accent: { DEFAULT: '#10B981', soft: '#34D399', deep: '#059669' },
+                        chart: { grid: 'rgba(148,163,184,0.12)', text: '#94A3B8' }
+                    },
+                    fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+                    boxShadow: {
+                        card: '0 10px 30px -12px rgba(2,6,23,0.65)',
+                        glow: '0 0 0 1px rgba(16,185,129,0.25), 0 12px 34px -14px rgba(16,185,129,0.35)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-feature-settings: 'cv02','cv03','cv04'; }
+
+        .card {
+            background: linear-gradient(180deg, rgba(31,41,55,0.92) 0%, rgba(17,24,39,0.96) 100%);
+            border: 1px solid rgba(148,163,184,0.10);
+            border-radius: 1.25rem;
+            box-shadow: 0 10px 30px -12px rgba(2,6,23,0.65);
+            transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+        }
+        .card:hover { transform: translateY(-2px); border-color: rgba(16,185,129,0.28); box-shadow: 0 18px 44px -18px rgba(16,185,129,0.28); }
+
+        .card-enter { animation: fadeUp .5s ease both; }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+        .nav-link { transition: background .2s ease, color .2s ease, border-color .2s ease; }
+        .nav-link:hover { background: rgba(16,185,129,0.10); color: #34D399; }
+        .nav-link[aria-current="page"] { background: rgba(16,185,129,0.14); color: #34D399; border-color: rgba(16,185,129,0.45); }
+
+        .metric-bar { transition: width .6s cubic-bezier(.22,.61,.36,1); }
+
+        .tab-btn[aria-selected="true"] { background: rgba(16,185,129,0.16); color: #34D399; border-color: rgba(16,185,129,0.5); }
+
+        .ring-track { background: conic-gradient(#10B981 var(--ring,0%), rgba(148,163,184,0.14) 0); }
+
+        .divider { height: 1px; background: linear-gradient(90deg, transparent, rgba(148,163,184,0.22), transparent); }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+        }
+    </style>
+</head>
+
+<body class="bg-charcoal text-slate-200 font-sans antialiased min-h-screen">
+
+    <!-- Mobile overlay behind sidebar drawer -->
+    <div id="sidebarBackdrop" onclick="closeSidebar()" class="fixed inset-0 bg-black/60 z-30 hidden lg:hidden"></div>
+
+    <!-- ============ FIXED SIDEBAR ============ -->
+    <aside id="sidebar" class="fixed left-0 top-0 h-full w-64 bg-charcoal-deep border-r border-slate-800/70 flex flex-col z-40 -translate-x-full lg:translate-x-0 transition-transform duration-300">
+        <div class="px-6 py-6 flex items-center gap-3 border-b border-slate-800/70">
+            <div class="w-10 h-10 rounded-xl bg-accent/15 border border-accent/30 flex items-center justify-center">
+                <i class="fa-solid fa-dna text-accent-soft text-lg"></i>
+            </div>
+            <div>
+                <p class="font-extrabold tracking-tight text-white leading-none">NutriAI</p>
+                <p class="text-[11px] text-slate-500 mt-1 uppercase tracking-widest">Health Dashboard</p>
+            </div>
+        </div>
+
+        <nav class="flex-1 px-3 py-5 space-y-1.5 text-sm" id="sideNav">
+            <a href="#view-dashboard" data-section="view-dashboard" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl border border-transparent text-slate-400" aria-current="page">
+                <i class="fa-solid fa-gauge-high w-5 text-center"></i> Dashboard
+            </a>
+            <a href="#view-analyzer" data-section="view-analyzer" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl border border-transparent text-slate-400">
+                <i class="fa-solid fa-utensils w-5 text-center"></i> Meal Analyzer
+            </a>
+            <a href="#view-suggestions" data-section="view-suggestions" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl border border-transparent text-slate-400">
+                <i class="fa-solid fa-lightbulb w-5 text-center"></i> Meal Suggestions
+            </a>
+            <a href="#view-insights" data-section="view-insights" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl border border-transparent text-slate-400">
+                <i class="fa-solid fa-chart-line w-5 text-center"></i> Insights
+            </a>
+            <a href="#view-comparison" data-section="view-comparison" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl border border-transparent text-slate-400">
+                <i class="fa-solid fa-scale-balanced w-5 text-center"></i> Comparison
+            </a>
+            <a href="#view-history" data-section="view-history" class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl border border-transparent text-slate-400">
+                <i class="fa-solid fa-clock-rotate-left w-5 text-center"></i> History
+            </a>
+            <button onclick="toggleChat()" class="nav-link w-full flex items-center gap-3 px-4 py-3 rounded-xl border border-transparent text-slate-400 text-left">
+                <i class="fa-solid fa-robot w-5 text-center"></i> AI Assistant
+            </button>
+        </nav>
+
+        <div class="px-6 py-5 border-t border-slate-800/70 text-[11px] text-slate-500 leading-relaxed">
+            <p><i class="fa-solid fa-shield-halved text-accent/70 mr-1"></i> Personalized targets from your BMR/TDEE profile.</p>
+            <p class="mt-1 opacity-70">Data source: live analysis results.</p>
+        </div>
+    </aside>
+
+    <!-- ============ MAIN COLUMN ============ -->
+    <div class="lg:pl-64 flex flex-col min-h-screen">
+
+        <!-- Top header -->
+        <header class="sticky top-0 z-20 bg-charcoal/85 backdrop-blur border-b border-slate-800/70">
+            <div class="px-4 sm:px-8 py-4 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <button id="mobileNavBtn" onclick="openSidebar()" class="lg:hidden w-10 h-10 rounded-xl bg-surface-raised border border-slate-700/60 text-slate-300">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <div>
+                        <h1 class="text-lg sm:text-xl font-bold text-white tracking-tight" id="pageTitle">Dashboard</h1>
+                        <p class="text-xs text-slate-500 hidden sm:block">AI-powered meal and nutrition intelligence</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <button onclick="toggleChat()" class="hidden sm:flex items-center gap-2 bg-accent/15 border border-accent/40 text-accent-soft hover:bg-accent/25 transition px-4 py-2 rounded-xl text-sm font-medium">
+                        <i class="fa-solid fa-comments"></i> Assistant
+                    </button>
+                    <div class="flex items-center gap-3 pl-3 border-l border-slate-800">
+                        <div class="w-9 h-9 rounded-full bg-gradient-to-br from-accent to-emerald-700 flex items-center justify-center text-charcoal-deep font-bold text-sm">NJ</div>
+                        <div class="hidden md:block text-right leading-tight">
+                            <p class="text-sm font-semibold text-slate-100">Member</p>
+                            <p class="text-[11px] text-slate-500">Personal profile</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="flex-1 px-4 sm:px-8 py-8 space-y-14 w-full max-w-[1400px] mx-auto">
+
+            <!-- ============ DASHBOARD VIEW ============ -->
+            <section id="view-dashboard" class="space-y-6 scroll-mt-24">
+
+                <!-- Calorie ring + nutrition cards -->
+                <div class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+
+                    <div class="card card-enter xl:col-span-1 p-6 flex flex-col items-center">
+                        <p class="text-xs uppercase tracking-widest text-slate-500 mb-5">Daily calorie progress</p>
+                        <div class="relative w-44 h-44 flex items-center justify-center">
+                            <canvas id="calorieRing"></canvas>
+                            <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-8">
+                                <span id="calorieConsumed" class="text-2xl font-extrabold text-white leading-none">—</span>
+                                <span id="calorieTarget" class="text-[11px] text-slate-500 mt-1">of target kcal</span>
+                            </div>
+                        </div>
+                        <p class="text-[11px] text-slate-500 mt-4 text-center">Current meal vs personalized target for the selected meal type.</p>
+                    </div>
+
+                    <div class="xl:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="card card-enter p-5">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-lg bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center"><i class="fa-solid fa-drumstick-bite text-accent-soft"></i></span>
+                                    <p class="text-sm font-semibold text-slate-200">Protein</p>
+                                </div>
+                                <p class="text-sm font-bold text-white"><span id="proteinValue">—</span><span class="text-slate-500 text-xs font-medium"> g</span></p>
+                            </div>
+                            <div class="mt-4 h-2 rounded-full bg-slate-700/50 overflow-hidden">
+                                <div id="proteinBar" class="metric-bar h-full w-0 rounded-full bg-gradient-to-r from-accent-deep to-accent-soft"></div>
+                            </div>
+                            <p id="proteinBarLabel" class="text-[11px] text-slate-500 mt-2">% of personalized target</p>
+                        </div>
+
+                        <div class="card card-enter p-5">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-lg bg-amber-500/15 border border-amber-500/30 flex items-center justify-center"><i class="fa-solid fa-wheat-awn text-amber-400"></i></span>
+                                    <p class="text-sm font-semibold text-slate-200">Carbohydrates</p>
+                                </div>
+                                <p class="text-sm font-bold text-white"><span id="carbsValue">—</span><span class="text-slate-500 text-xs font-medium"> g</span></p>
+                            </div>
+                            <div class="mt-4 h-2 rounded-full bg-slate-700/50 overflow-hidden">
+                                <div id="carbsBar" class="metric-bar h-full w-0 rounded-full bg-gradient-to-r from-amber-600 to-amber-400"></div>
+                            </div>
+                            <p id="carbsBarLabel" class="text-[11px] text-slate-500 mt-2">share of total macro grams</p>
+                        </div>
+
+                        <div class="card card-enter p-5">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-lg bg-rose-500/15 border border-rose-500/30 flex items-center justify-center"><i class="fa-solid fa-droplet text-rose-400"></i></span>
+                                    <p class="text-sm font-semibold text-slate-200">Fat</p>
+                                </div>
+                                <p class="text-sm font-bold text-white"><span id="fatValue">—</span><span class="text-slate-500 text-xs font-medium"> g</span></p>
+                            </div>
+                            <div class="mt-4 h-2 rounded-full bg-slate-700/50 overflow-hidden">
+                                <div id="fatBar" class="metric-bar h-full w-0 rounded-full bg-gradient-to-r from-rose-600 to-rose-400"></div>
+                            </div>
+                            <p id="fatBarLabel" class="text-[11px] text-slate-500 mt-2">share of total macro grams</p>
+                        </div>
+
+                        <div class="card card-enter p-5">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-lg bg-sky-500/15 border border-sky-500/30 flex items-center justify-center"><i class="fa-solid fa-leaf text-sky-400"></i></span>
+                                    <p class="text-sm font-semibold text-slate-200">Fibre</p>
+                                </div>
+                                <p class="text-sm font-bold text-white"><span id="fiberValue">—</span><span class="text-slate-500 text-xs font-medium"> g</span></p>
+                            </div>
+                            <div class="mt-4 h-2 rounded-full bg-slate-700/50 overflow-hidden">
+                                <div id="fiberBar" class="metric-bar h-full w-0 rounded-full bg-gradient-to-r from-sky-600 to-sky-400"></div>
+                            </div>
+                            <p id="fiberBarLabel" class="text-[11px] text-slate-500 mt-2">% of personalized target</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Balance gauge + summary cards -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+                    <div class="card card-enter p-6 flex flex-col">
+                        <p class="text-xs uppercase tracking-widest text-slate-500 mb-4">Meal balance score</p>
+                        <div class="relative h-40 flex items-center justify-center">
+                            <canvas id="balanceGauge"></canvas>
+                            <div class="absolute bottom-2 flex flex-col items-center">
+                                <span class="text-3xl font-extrabold text-white leading-none"><span id="starRating">-</span><span class="text-sm text-slate-500 font-semibold"> / 5</span></span>
+                                <span id="qualityLabel" class="text-[11px] font-semibold text-accent-soft mt-1 uppercase tracking-wide">Pending</span>
+                            </div>
+                        </div>
+                        <div id="balanceStars" class="flex justify-center gap-1.5 mt-5 text-slate-700"></div>
+                    </div>
+
+                    <div class="card card-enter p-6 flex flex-col items-start justify-center gap-5">
+                        <div class="flex items-center gap-4">
+                            <span class="w-11 h-11 rounded-xl bg-indigo-500/15 border border-indigo-500/30 flex items-center justify-center"><i class="fa-solid fa-weight-scale text-indigo-400 text-lg"></i></span>
+                            <div>
+                                <p class="text-[11px] uppercase tracking-widest text-slate-500">Body Mass Index</p>
+                                <p class="text-2xl font-extrabold text-white mt-0.5"><span id="bmiValue">-</span></p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <span class="w-11 h-11 rounded-xl bg-accent/15 border border-accent/30 flex items-center justify-center"><i class="fa-solid fa-stopwatch text-accent-soft text-lg"></i></span>
+                            <div>
+                                <p class="text-[11px] uppercase tracking-widest text-slate-500">Estimated digestion</p>
+                                <p class="text-2xl font-extrabold text-white mt-0.5"><span id="digestionTime">0</span><span class="text-sm text-slate-500 font-semibold"> h</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card card-enter p-6 flex flex-col gap-4">
+                        <div class="flex items-center justify-between">
+                            <p class="text-xs uppercase tracking-widest text-slate-500">Hydration</p>
+                            <span class="text-[10px] px-2 py-0.5 rounded-full bg-sky-500/15 border border-sky-500/40 text-sky-300">live · measured + logged</span>
+                        </div>
+                        <div>
+                            <p class="text-[10px] uppercase tracking-widest text-slate-500">Total water today</p>
+                            <p class="text-3xl font-extrabold text-white leading-none mt-1"><span id="hydrationTotal">—</span></p>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3 text-[11px]">
+                            <div class="bg-surface-raised/60 border border-slate-700/50 rounded-xl p-3">
+                                <p class="text-slate-500">Water from food</p>
+                                <p class="text-slate-100 font-bold mt-1"><span id="hydrationFood">—</span></p>
+                                <p class="text-[10px] text-slate-600 mt-1">Estimated (USDA-derived)</p>
+                            </div>
+                            <div class="bg-surface-raised/60 border border-slate-700/50 rounded-xl p-3">
+                                <p class="text-slate-500">Drinking water logged</p>
+                                <p class="text-slate-100 font-bold mt-1"><span id="hydrationDrink">—</span></p>
+                                <p class="text-[10px] text-slate-600 mt-1">Manual entries</p>
+                            </div>
+                        </div>
+                        <div class="h-2 rounded-full bg-slate-700/50 overflow-hidden">
+                            <div id="hydrationBar" class="metric-bar h-full w-0 rounded-full bg-gradient-to-r from-sky-600 to-sky-400"></div>
+                        </div>
+                        <p id="hydrationRemaining" class="text-[11px] text-slate-500">Target: 3.0 L daily — remaining amount pending.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <button onclick="logWater(100)" class="text-[11px] font-semibold px-3 py-1.5 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-300 hover:text-sky-300 transition">+100 ml</button>
+                            <button onclick="logWater(250)" class="text-[11px] font-semibold px-3 py-1.5 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-300 hover:text-sky-300 transition">+250 ml</button>
+                            <button onclick="logWater(500)" class="text-[11px] font-semibold px-3 py-1.5 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-300 hover:text-sky-300 transition">+500 ml</button>
+                            <button onclick="logWater(750)" class="text-[11px] font-semibold px-3 py-1.5 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-300 hover:text-sky-300 transition">+750 ml</button>
+                            <input type="number" id="hydrationCustomInput" min="1" max="5000" placeholder="ml" class="w-20 bg-surface-raised border border-slate-700/70 rounded-lg px-2 py-1.5 text-[11px] text-slate-100 outline-none focus:ring-2 focus:ring-sky-500/50">
+                            <button onclick="logWaterCustom()" class="text-[11px] font-bold px-3 py-1.5 rounded-lg bg-gradient-to-r from-sky-600 to-sky-400 text-charcoal-deep transition">Log</button>
+                        </div>
+                        <div id="hydrationLogsList" class="space-y-1.5 max-h-28 overflow-y-auto"></div>
+                        <p id="hydrationNote" class="text-[10px] text-slate-600"></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ ANALYZER VIEW ============ -->
+            <section id="view-analyzer" class="space-y-6 scroll-mt-24">
+
+                <div class="flex items-center gap-3">
+                    <span class="h-8 w-1.5 rounded-full bg-accent"></span>
+                    <h2 class="text-xl font-bold text-white tracking-tight">Meal Analyzer</h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+
+                    <!-- Profile + input -->
+                    <div class="card card-enter lg:col-span-2 p-6 space-y-6">
+                        <div>
+                            <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2"><i class="fa-solid fa-sliders text-accent-soft"></i> User Profile</h3>
+                            <div class="grid grid-cols-2 gap-3 mt-4 text-sm">
+                                <div>
+                                    <label class="block text-[11px] font-semibold text-slate-500 mb-1.5 uppercase tracking-wide">Height (cm)</label>
+                                    <input type="number" id="height" value="175" class="w-full bg-surface-raised border border-slate-700/70 rounded-xl p-2.5 text-slate-100 outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/50 transition">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-semibold text-slate-500 mb-1.5 uppercase tracking-wide">Weight (kg)</label>
+                                    <input type="number" id="weight" value="70" class="w-full bg-surface-raised border border-slate-700/70 rounded-xl p-2.5 text-slate-100 outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/50 transition">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-semibold text-slate-500 mb-1.5 uppercase tracking-wide">Age</label>
+                                    <input type="number" id="age" value="22" class="w-full bg-surface-raised border border-slate-700/70 rounded-xl p-2.5 text-slate-100 outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/50 transition">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-semibold text-slate-500 mb-1.5 uppercase tracking-wide">Gender</label>
+                                    <select id="gender" class="w-full bg-surface-raised border border-slate-700/70 rounded-xl p-2.5 text-slate-100 outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/50 transition">
+                                        <option>Male</option>
+                                        <option>Female</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div>
+                            <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2"><i class="fa-solid fa-bowl-food text-accent-soft"></i> Meal Input</h3>
+                            <label class="block text-[11px] font-semibold text-slate-500 mt-4 mb-1.5 uppercase tracking-wide">Meal Type</label>
+                            <select id="mealType" class="w-full bg-surface-raised border border-slate-700/70 rounded-xl p-2.5 mb-4 text-slate-100 outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/50 transition">
+                                <option>Breakfast</option>
+                                <option selected>Lunch</option>
+                                <option>Dinner</option>
+                                <option>Snack</option>
+                            </select>
+
+                            <label class="block text-[11px] font-semibold text-slate-500 mb-1.5 uppercase tracking-wide">Describe your meal</label>
+                            <textarea id="mealInput" placeholder="e.g. 2 roti, 100g rice, 30g dal, 30g aloo sabzi" class="w-full bg-surface-raised border border-slate-700/70 rounded-xl p-3.5 h-24 text-sm text-slate-100 placeholder-slate-600 outline-none focus:ring-2 focus:ring-accent/60 focus:border-accent/50 resize-none transition"></textarea>
+                        </div>
+
+                        <button onclick="analyzeMeal()" class="w-full bg-gradient-to-r from-accent-deep to-accent hover:shadow-glow text-charcoal-deep font-bold py-3.5 rounded-xl shadow-card transition flex justify-center items-center gap-2">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i> Analyze Meal
+                        </button>
+                    </div>
+
+                    <!-- Meal cards + nudge -->
+                    <div class="lg:col-span-3 space-y-6">
+                        <div id="nudgeCard" class="rounded-2xl p-5 border border-accent/30 bg-gradient-to-r from-emerald-500/10 via-teal-500/10 to-transparent shadow-card flex items-center justify-between gap-4">
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div class="bg-accent/15 border border-accent/30 p-3 rounded-2xl shrink-0"><i class="fa-solid fa-lightbulb text-accent-soft text-xl"></i></div>
+                                <div class="min-w-0">
+                                    <h3 id="nudgeTitle" class="font-bold text-white text-base truncate">Personalised Recommendation Engine Ready</h3>
+                                    <p id="nudgeMessage" class="text-xs text-slate-400 mt-0.5">Enter your physical profile and meal log below.</p>
+                                </div>
+                            </div>
+                            <span id="nudgeTag" class="bg-accent/20 border border-accent/40 text-accent-soft text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest shrink-0">Initialized</span>
+                        </div>
+
+                        <div class="grid grid-cols-2 xl:grid-cols-4 gap-4">
+                            <div id="mealCardBreakfast" class="card card-enter p-5">
+                                <div class="flex items-center justify-between">
+                                    <span class="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center"><i class="fa-solid fa-sun text-amber-400"></i></span>
+                                    <span id="mealScoreBreakfast" class="text-xs font-bold text-slate-500">—</span>
+                                </div>
+                                <p class="text-sm font-semibold text-slate-200 mt-4">Breakfast</p>
+                                <p id="mealMetaBreakfast" class="text-[11px] text-slate-500 mt-1">No meal logged yet.</p>
+                            </div>
+                            <div id="mealCardLunch" class="card card-enter p-5">
+                                <div class="flex items-center justify-between">
+                                    <span class="w-9 h-9 rounded-xl bg-accent/15 border border-accent/30 flex items-center justify-center"><i class="fa-solid fa-plate-wheat text-accent-soft"></i></span>
+                                    <span id="mealScoreLunch" class="text-xs font-bold text-slate-500">—</span>
+                                </div>
+                                <p class="text-sm font-semibold text-slate-200 mt-4">Lunch</p>
+                                <p id="mealMetaLunch" class="text-[11px] text-slate-500 mt-1">No meal logged yet.</p>
+                            </div>
+                            <div id="mealCardDinner" class="card card-enter p-5">
+                                <div class="flex items-center justify-between">
+                                    <span class="w-9 h-9 rounded-xl bg-indigo-500/15 border border-indigo-500/30 flex items-center justify-center"><i class="fa-solid fa-moon text-indigo-400"></i></span>
+                                    <span id="mealScoreDinner" class="text-xs font-bold text-slate-500">—</span>
+                                </div>
+                                <p class="text-sm font-semibold text-slate-200 mt-4">Dinner</p>
+                                <p id="mealMetaDinner" class="text-[11px] text-slate-500 mt-1">No meal logged yet.</p>
+                            </div>
+                            <div id="mealCardSnack" class="card card-enter p-5">
+                                <div class="flex items-center justify-between">
+                                    <span class="w-9 h-9 rounded-xl bg-rose-500/15 border border-rose-500/30 flex items-center justify-center"><i class="fa-solid fa-cookie-bite text-rose-400"></i></span>
+                                    <span id="mealScoreSnack" class="text-xs font-bold text-slate-500">—</span>
+                                </div>
+                                <p class="text-sm font-semibold text-slate-200 mt-4">Snack</p>
+                                <p id="mealMetaSnack" class="text-[11px] text-slate-500 mt-1">No meal logged yet.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ INSIGHTS VIEW ============ -->
+            <section id="view-insights" class="space-y-6 scroll-mt-24">
+
+                <div class="flex items-center gap-3">
+                    <span class="h-8 w-1.5 rounded-full bg-accent"></span>
+                    <h2 class="text-xl font-bold text-white tracking-tight">Nutrition Insights</h2>
+                </div>
+
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="card card-enter p-6">
+                        <h3 class="text-sm font-bold text-slate-100">Macro Distribution</h3>
+                        <p class="text-[11px] text-slate-500 mt-1">Grams of protein, carbs and fat in the analyzed meal.</p>
+                        <div class="h-72 mt-5 flex items-center justify-center"><canvas id="macroChart"></canvas></div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+                    <div class="card card-enter p-6">
+                        <h3 class="text-sm font-bold text-slate-100">Nutritional Gap Analysis</h3>
+                        <p class="text-[11px] text-slate-500 mt-1">Low / sufficient / high is measured against personalized per-meal targets.</p>
+                        <div id="gapList" class="mt-5 space-y-3 text-sm">
+                            <p class="text-slate-600 italic text-xs">Analyze a meal to populate gap analysis.</p>
+                        </div>
+                    </div>
+
+                    <div class="card card-enter p-6">
+                        <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2"><i class="fa-solid fa-robot text-accent-soft"></i> AI Recommendations</h3>
+                        <p class="text-[11px] text-slate-500 mt-1">Generated from your latest meal metrics.</p>
+                        <ul id="recommendationsList" class="mt-5 space-y-3">
+                            <li class="italic text-slate-500 text-xs">Submit your meal to get custom suggestions.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ NUTRITION COMPARISON VIEW ============ -->
+            <section id="view-comparison" class="space-y-6 scroll-mt-24">
+
+                <div class="flex items-center gap-3">
+                    <span class="h-8 w-1.5 rounded-full bg-accent"></span>
+                    <h2 class="text-xl font-bold text-white tracking-tight">Nutrition Comparison</h2>
+                </div>
+
+                <div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+
+                    <!-- A. Actual vs Ideal line graph -->
+                    <div class="card card-enter p-6">
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <h3 class="text-sm font-bold text-slate-100">Actual vs Ideal — Daily Trend</h3>
+                                <p class="text-[11px] text-slate-500 mt-1">Today's cumulative intake vs personalized daily targets, shown as % of target.</p>
+                            </div>
+                            <span class="hidden sm:flex flex-col items-end gap-1.5 text-[11px] text-slate-500">
+                                <span class="flex items-center gap-1.5"><span class="w-3 h-0.5 bg-accent rounded"></span>Actual</span>
+                                <span class="flex items-center gap-1.5"><span class="w-3 h-0.5 bg-blue-500 rounded"></span>Ideal target</span>
+                            </span>
+                        </div>
+                        <div class="h-72 mt-5"><canvas id="compareChart"></canvas></div>
+                        <p id="compareLineNote" class="text-[11px] text-slate-500 mt-4">Log a meal to populate this comparison. Carbohydrates and fat have no personalized daily targets yet, so they are not charted here rather than shown against invented values.</p>
+                    </div>
+
+                    <!-- B. Actual vs Ideal grouped bar graph -->
+                    <div class="card card-enter p-6">
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <h3 class="text-sm font-bold text-slate-100">Actual vs Ideal — Nutrient Gaps</h3>
+                                <p class="text-[11px] text-slate-500 mt-1">Today's cumulative amounts beside personalized target amounts per nutrient.</p>
+                            </div>
+                            <span class="hidden sm:flex flex-col items-end gap-1.5 text-[11px] text-slate-500">
+                                <span class="flex items-center gap-1.5"><span class="w-3 h-3 bg-accent rounded"></span>Actual</span>
+                                <span class="flex items-center gap-1.5"><span class="w-3 h-3 bg-blue-500 rounded"></span>Ideal</span>
+                            </span>
+                        </div>
+                        <div class="h-72 mt-5"><canvas id="compareBarChart"></canvas></div>
+                        <p id="compareBarNote" class="text-[11px] text-slate-500 mt-4">Units: calories in kcal; macros in grams. Carb and fat targets are unavailable from the current API, so only actual values appear for them, with tooltips stating that no target exists.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ HISTORY VIEW ============ -->
+            <section id="view-history" class="space-y-6 scroll-mt-24">
+
+                <div class="flex items-center gap-3">
+                    <span class="h-8 w-1.5 rounded-full bg-accent"></span>
+                    <h2 class="text-xl font-bold text-white tracking-tight">History & Analytics</h2>
+                </div>
+
+                <div class="card card-enter p-6">
+                    <div class="flex flex-wrap items-center justify-between gap-4">
+                        <div>
+                            <h3 class="text-sm font-bold text-slate-100">Score Trend</h3>
+                            <p class="text-[11px] text-slate-500 mt-1">Meal balance score across meals logged in this session.</p>
+                        </div>
+                        <div class="flex gap-2 text-xs" role="tablist">
+                            <button id="tabDaily" onclick="showAnalytics('daily')" aria-selected="true" class="tab-btn px-4 py-2 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-400 font-semibold">Daily</button>
+                            <button id="tabWeekly" onclick="showAnalytics('weekly')" aria-selected="false" class="tab-btn px-4 py-2 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-400 font-semibold">Weekly</button>
+                            <button id="tabMonthly" onclick="showAnalytics('monthly')" aria-selected="false" class="tab-btn px-4 py-2 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-400 font-semibold">Monthly</button>
+                        </div>
+                    </div>
+                    <div class="h-64 mt-6"><canvas id="historyChart"></canvas></div>
+                    <div id="analyticsContent" class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6"></div>
+                    <p class="text-[11px] text-slate-600 mt-4">History is stored persistently in SQLite (data/nutriai.db) with timestamps, meal types, foods, quantities, nutrients and scores. Daily, weekly (Mon–Sun) and monthly views read real stored records only — nothing is fabricated, and ranges with no records show empty states.</p>
+                </div>
+            </section>
+
+            <!-- ============ SMART MEAL SUGGESTIONS VIEW (page bottom) ============ -->
+            <section id="view-suggestions" class="space-y-6 scroll-mt-24">
+
+                <div class="flex items-center gap-3">
+                    <span class="h-8 w-1.5 rounded-full bg-accent"></span>
+                    <h2 class="text-xl font-bold text-white tracking-tight">Smart Meal Suggestions</h2>
+                </div>
+
+                <div class="flex flex-wrap gap-2 text-xs" role="tablist">
+                    <button id="suggTabBreakfast" onclick="selectSuggestionTab('Breakfast')" aria-selected="true" class="tab-btn px-4 py-2 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-400 font-semibold">Breakfast</button>
+                    <button id="suggTabLunch" onclick="selectSuggestionTab('Lunch')" aria-selected="false" class="tab-btn px-4 py-2 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-400 font-semibold">Lunch</button>
+                    <button id="suggTabDinner" onclick="selectSuggestionTab('Dinner')" aria-selected="false" class="tab-btn px-4 py-2 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-400 font-semibold">Dinner</button>
+                    <button id="suggTabSnack" onclick="selectSuggestionTab('Snack')" aria-selected="false" class="tab-btn px-4 py-2 rounded-lg border border-slate-700/70 bg-surface-raised text-slate-400 font-semibold">Snack</button>
+                </div>
+
+                <div id="suggestionsGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                    <div class="card card-enter p-6 text-xs text-slate-500">Loading suggestions…</div>
+                </div>
+
+                <p class="text-[11px] text-slate-600">
+                    Suggestions are transparent nutrition-gap rules (no ML claims) built from USDA Foundation Foods per-100 g values multiplied by editable suggested portions.
+                    Approximate substitutes (dal, roti, paneer, rice state) and confirmation-required substitutes are badged; unknown nutrients stay unknown.
+                    “Use This Meal” only fills the analyzer input — nothing is analyzed or saved automatically.
+                </p>
+            </section>
+
+        </main>
+
+        <footer class="px-4 sm:px-8 py-6 border-t border-slate-800/70 text-[11px] text-slate-600">
+            NutriAI — Smart Meal & Nutrition Analyzer · All values come from the live analysis engine.
+        </footer>
+    </div>
+
+    <!-- ============ CHAT DRAWER ============ -->
+    <div id="chatDrawer" class="fixed right-0 top-0 h-full w-80 sm:w-96 bg-charcoal-deep border-l border-slate-800 shadow-2xl transform translate-x-full transition-transform duration-300 z-50 flex flex-col">
+        <div class="bg-gradient-to-r from-emerald-600/25 to-transparent border-b border-slate-800 p-4 flex justify-between items-center">
+            <h3 class="font-bold text-white flex items-center gap-2"><i class="fa-solid fa-robot text-accent-soft"></i> AI Assistant</h3>
+            <button onclick="toggleChat()" class="text-slate-400 hover:text-accent-soft transition"><i class="fa-solid fa-xmark text-lg"></i></button>
+        </div>
+        <div id="chatMessages" class="flex-1 p-4 overflow-y-auto space-y-3 bg-charcoal text-sm">
+            <div class="bg-surface-raised border border-slate-700/60 text-slate-200 p-3 rounded-xl rounded-tl-sm max-w-[85%]">
+                Hi! Ask me why your meal received its rating!
+            </div>
+        </div>
+        <div class="p-3 border-t border-slate-800 flex gap-2">
+            <input type="text" id="chatInput" placeholder="Ask AI..." class="flex-1 bg-surface-raised border border-slate-700/70 rounded-xl px-3 py-2.5 text-sm text-slate-100 placeholder-slate-600 outline-none focus:ring-2 focus:ring-accent/60 transition">
+            <button onclick="sendChatMessage()" class="bg-gradient-to-r from-accent-deep to-accent text-charcoal-deep px-4 py-2 rounded-xl font-bold hover:shadow-glow transition"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script>
+        let macroChartInstance = null;
+        let historyChartInstance = null;
+        let calorieRingInstance = null;
+        let gaugeInstance = null;
+        let compareChartInstance = null;
+        let compareBarChartInstance = null;
+        let latestHistory = [];
+        let lastComparison = null;
+        let currentAnalyticsPeriod = 'daily';
+
+        const CHART_TEXT = '#94A3B8';
+        const CHART_GRID = 'rgba(148,163,184,0.12)';
+
+        // Safely append a chat bubble without exposing the page to XSS:
+        // text content is assigned via textContent, never parsed as HTML.
+        function appendChatMessage(text, wrapperClasses) {
+            const messagesDiv = document.getElementById('chatMessages');
+            const bubble = document.createElement('div');
+            bubble.className = wrapperClasses;
+            bubble.textContent = text;
+            messagesDiv.appendChild(bubble);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+
+        function toggleChat() {
+            document.getElementById('chatDrawer').classList.toggle('translate-x-full');
+        }
+
+        function openSidebar() {
+            document.getElementById('sidebar').classList.remove('-translate-x-full');
+            document.getElementById('sidebarBackdrop').classList.remove('hidden');
+        }
+
+        function closeSidebar() {
+            document.getElementById('sidebar').classList.add('-translate-x-full');
+            document.getElementById('sidebarBackdrop').classList.add('hidden');
+        }
+
+        function setText(id, value) {
+            document.getElementById(id).innerText = value;
+        }
+
+        function setBar(id, pct) {
+            document.getElementById(id).style.width = Math.max(0, Math.min(100, pct)) + '%';
+        }
+
+        function pctOf(actual, target) {
+            if (target === null || target === undefined || target <= 0) return null;
+            return (actual / target) * 100;
+        }
+
+        function makeGapRow(label, actualText, pct, hasTarget) {
+            const row = document.createElement('div');
+            row.className = 'flex items-center justify-between gap-4 bg-surface-raised/60 border border-slate-700/50 rounded-xl px-4 py-3';
+
+            const left = document.createElement('div');
+            const name = document.createElement('p');
+            name.className = 'font-semibold text-slate-200';
+            name.textContent = label;
+            const value = document.createElement('p');
+            value.className = 'text-[11px] text-slate-500 mt-0.5';
+            value.textContent = actualText;
+            left.appendChild(name);
+            left.appendChild(value);
+
+            const badge = document.createElement('span');
+            badge.className = 'text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full border';
+            if (!hasTarget || pct === null) {
+                badge.textContent = 'no target';
+                badge.classList.add('bg-slate-700/40', 'text-slate-400', 'border-slate-600/50');
+            } else if (pct < 70) {
+                badge.textContent = 'low';
+                badge.classList.add('bg-rose-500/15', 'text-rose-300', 'border-rose-500/40');
+            } else if (pct <= 130) {
+                badge.textContent = 'sufficient';
+                badge.classList.add('bg-emerald-500/15', 'text-emerald-300', 'border-emerald-500/40');
+            } else {
+                badge.textContent = 'high';
+                badge.classList.add('bg-amber-500/15', 'text-amber-300', 'border-amber-500/40');
+            }
+
+            row.appendChild(left);
+            row.appendChild(badge);
+            return row;
+        }
+
+        function renderStars(rating) {
+            const container = document.getElementById('balanceStars');
+            container.innerHTML = '';
+            const filled = Math.round(Number(rating) || 0);
+            for (let i = 1; i <= 5; i++) {
+                const icon = document.createElement('i');
+                icon.className = i <= filled ? 'fa-solid fa-star text-amber-400' : 'fa-regular fa-star text-slate-700';
+                container.appendChild(icon);
+            }
+        }
+
+        function renderGapAnalysis(metrics, targets) {
+            const gapList = document.getElementById('gapList');
+            gapList.innerHTML = '';
+
+            const entries = [
+                { label: 'Calories', actual: metrics.calories, target: targets.target_calories, unit: 'kcal' },
+                { label: 'Protein', actual: metrics.protein, target: targets.target_protein, unit: 'g' },
+                { label: 'Fibre', actual: metrics.fiber, target: targets.target_fiber, unit: 'g' },
+                { label: 'Carbohydrates', actual: metrics.carbs, target: null, unit: 'g' },
+                { label: 'Fat', actual: metrics.fat, target: null, unit: 'g' }
+            ];
+
+            entries.forEach(e => {
+                const pct = pctOf(e.actual, e.target);
+                const actualText = hasTargetLabel(e.target, e.actual, e.unit);
+                gapList.appendChild(makeGapRow(e.label, actualText, pct, e.target !== null));
+            });
+
+            function hasTargetLabel(target, actual, unit) {
+                if (target === null) return actual + ' ' + unit + ' consumed — no personalized target available';
+                return actual + ' of ' + target + ' ' + unit + ' target';
+            }
+        }
+
+        function renderMealCards(rows) {
+            const types = ['Breakfast', 'Lunch', 'Dinner', 'Snack'];
+            const entries = (rows || []).map(r => ({ meal: r.meal || r.meal_type, score: r.score }));
+            types.forEach(type => {
+                const metaId = 'mealMeta' + type;
+                const scoreId = 'mealScore' + type;
+                const ofType = entries.filter(h => h.meal === type);
+                if (ofType.length === 0) {
+                    setText(metaId, 'No meal logged yet.');
+                    setText(scoreId, '—');
+                    document.getElementById(scoreId).className = 'text-xs font-bold text-slate-500';
+                    return;
+                }
+                const latest = ofType[ofType.length - 1];
+                setText(metaId, ofType.length + ' logged in persisted history · latest analysis');
+                const scoreEl = document.getElementById(scoreId);
+                scoreEl.innerText = '⭐ ' + latest.score;
+                scoreEl.className = 'text-xs font-bold text-accent-soft';
+            });
+        }
+
+        function buildHistoryChart(rows, period, summary) {
+            let labels = [];
+            let data = [];
+            let datasetLabel = 'Meal Score';
+            if (rows && rows.length) {
+                labels = rows.map(r => period === 'daily' ? String(r.created_at || '').slice(11, 16) || ('Meal ' + (labels.length + 1)) : r.date);
+                data = rows.map(r => r.score);
+            } else if (summary && Array.isArray(summary.per_day) && summary.per_day.length) {
+                labels = summary.per_day.map(d => d.date);
+                data = summary.per_day.map(d => d.avg_score);
+                datasetLabel = 'Average daily score';
+            }
+            const histCtx = document.getElementById('historyChart').getContext('2d');
+            if (historyChartInstance) historyChartInstance.destroy();
+            historyChartInstance = new Chart(histCtx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: datasetLabel,
+                        data: data,
+                        borderColor: '#10B981',
+                        backgroundColor: 'rgba(16,185,129,0.12)',
+                        pointBackgroundColor: '#34D399',
+                        fill: true,
+                        tension: 0.35
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { labels: { color: CHART_TEXT } } },
+                    scales: {
+                        y: { min: 1, max: 5, grid: { color: CHART_GRID }, ticks: { color: CHART_TEXT } },
+                        x: { grid: { display: false }, ticks: { color: CHART_TEXT } }
+                    }
+                }
+            });
+        }
+
+        async function showAnalytics(period) {
+            currentAnalyticsPeriod = period;
+            ['Daily', 'Weekly', 'Monthly'].forEach(name => {
+                const btn = document.getElementById('tab' + name);
+                btn.setAttribute('aria-selected', String(name.toLowerCase() === period));
+            });
+
+            const content = document.getElementById('analyticsContent');
+            content.innerHTML = '';
+
+            function statCard(title, valueText, hint) {
+                const card = document.createElement('div');
+                card.className = 'bg-surface-raised/60 border border-slate-700/50 rounded-xl p-4';
+                const t = document.createElement('p');
+                t.className = 'text-[10px] uppercase tracking-widest text-slate-500';
+                t.textContent = title;
+                const v = document.createElement('p');
+                v.className = 'text-xl font-extrabold text-white mt-1';
+                v.textContent = valueText;
+                const h = document.createElement('p');
+                h.className = 'text-[11px] text-slate-500 mt-1';
+                h.textContent = hint;
+                card.appendChild(t);
+                card.appendChild(v);
+                card.appendChild(h);
+                return card;
+            }
+
+            function emptyState(message) {
+                const wrap = document.createElement('div');
+                wrap.className = 'sm:col-span-3 border border-dashed border-slate-700/70 rounded-xl p-6 text-center';
+                const icon = document.createElement('i');
+                icon.className = 'fa-solid fa-database text-slate-600 text-2xl';
+                const text = document.createElement('p');
+                text.className = 'text-xs text-slate-500 mt-3';
+                text.textContent = message;
+                wrap.appendChild(icon);
+                wrap.appendChild(text);
+                return wrap;
+            }
+
+            const loading = document.createElement('p');
+            loading.className = 'sm:col-span-3 text-xs text-slate-500';
+            loading.textContent = 'Loading persisted history…';
+            content.appendChild(loading);
+
+            let rows = [];
+            let summary = null;
+            let fetchError = null;
+            try {
+                const [histRes, sumRes] = await Promise.all([
+                    fetch('/api/history?range=' + encodeURIComponent(period)),
+                    fetch('/api/history/summary?range=' + encodeURIComponent(period))
+                ]);
+                const histData = await histRes.json();
+                const sumData = await sumRes.json();
+                if (histRes.ok && Array.isArray(histData.history)) rows = histData.history;
+                if (sumRes.ok && sumData.summary) summary = sumData.summary;
+                if (!histRes.ok || !sumRes.ok) fetchError = (histData && histData.message) || (sumData && sumData.message) || 'history request failed';
+            } catch (err) {
+                fetchError = 'history request failed';
+            }
+
+            content.innerHTML = '';
+
+            if (!summary) {
+                content.appendChild(emptyState('Persisted history is unavailable right now (' + fetchError + '). Analysis still works; saving status is reported per response.'));
+                buildHistoryChart([], period, null);
+                return;
+            }
+
+            const periodLabels = {
+                daily: 'Today — persisted records',
+                weekly: 'This calendar week (Mon–Sun) — persisted records',
+                monthly: 'This calendar month — persisted records'
+            };
+            const meals = summary.meals;
+            const avg = summary.avg_score === null || summary.avg_score === undefined ? '—' : summary.avg_score;
+
+            content.appendChild(statCard('Meals logged', String(meals), periodLabels[period] || period));
+            content.appendChild(statCard('Average balance score', String(avg), 'Out of 5.0'));
+            content.appendChild(statCard('Total calories', String(summary.total_calories) + ' kcal', 'Sum of stored meals in range'));
+
+            buildHistoryChart(rows, period, summary);
+        }
+
+        function renderCalorieRing(metrics, targets) {
+            const consumed = Number(metrics.calories) || 0;
+            const target = Number(targets.target_calories) || 0;
+            const pct = target > 0 ? Math.min(100, (consumed / target) * 100) : 0;
+            setText('calorieConsumed', consumed);
+            setText('calorieTarget', 'of ' + (target || '—') + ' kcal target');
+
+            const ctx = document.getElementById('calorieRing').getContext('2d');
+            if (calorieRingInstance) calorieRingInstance.destroy();
+            calorieRingInstance = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    datasets: [{
+                        data: [target > 0 ? pct : 0, target > 0 ? 100 - pct : 100],
+                        backgroundColor: [
+                            'rgba(16,185,129,0.9)',
+                            'rgba(148,163,184,0.14)'
+                        ],
+                        borderWidth: 0,
+                        cutout: '82%'
+                    }]
+                },
+                options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { enabled: false } } }
+            });
+        }
+
+        function renderBalanceGauge(rating) {
+            const value = Math.max(0, Math.min(5, Number(rating) || 0));
+            const ctx = document.getElementById('balanceGauge').getContext('2d');
+            if (gaugeInstance) gaugeInstance.destroy();
+            gaugeInstance = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    datasets: [{
+                        data: [value, 5 - value],
+                        backgroundColor: ['rgba(16,185,129,0.9)', 'rgba(148,163,184,0.14)'],
+                        borderWidth: 0,
+                        cutout: '78%',
+                        circumference: 180,
+                        rotation: 270
+                    }]
+                },
+                options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { enabled: false } } }
+            });
+        }
+
+        function renderCompareChart(totals, targets) {
+            const units = { calories: 'kcal', protein: 'g', fiber: 'g' };
+            const rows = [
+                { key: 'calories', label: 'Calories', target: targets.calories },
+                { key: 'protein', label: 'Protein', target: targets.protein },
+                { key: 'fiber', label: 'Fibre', target: targets.fiber }
+            ];
+            const actualPct = rows.map(r => pctOf(Number(totals[r.key]) || 0, r.target));
+            const ctx = document.getElementById('compareChart').getContext('2d');
+            if (compareChartInstance) compareChartInstance.destroy();
+            compareChartInstance = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: rows.map(r => r.label),
+                    datasets: [
+                        {
+                            label: 'Ideal (target = 100%)',
+                            data: rows.map(r => 100),
+                            borderColor: '#3B82F6',
+                            backgroundColor: 'rgba(59,130,246,0.10)',
+                            borderDash: [6, 6],
+                            pointRadius: 0,
+                            fill: false
+                        },
+                        {
+                            label: 'Actual (% of daily target)',
+                            data: actualPct,
+                            borderColor: '#10B981',
+                            backgroundColor: 'rgba(16,185,129,0.15)',
+                            pointBackgroundColor: '#34D399',
+                            pointRadius: 5,
+                            tension: 0.35,
+                            fill: true,
+                            spanGaps: false
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { labels: { color: CHART_TEXT, usePointStyle: true } },
+                        tooltip: {
+                            callbacks: {
+                                label: function (context) {
+                                    const row = rows[context.dataIndex];
+                                    const unit = units[row.key];
+                                    const actual = Number(totals[row.key]) || 0;
+                                    if (context.datasetIndex === 0) {
+                                        return 'Ideal target: ' + row.target + ' ' + unit + ' (100%)';
+                                    }
+                                    if (row.target === null || row.target === undefined) {
+                                        return 'Actual: ' + actual + ' ' + unit + ' — no personalized target';
+                                    }
+                                    const pct = ((actual / row.target) * 100).toFixed(0);
+                                    return 'Actual: ' + actual + ' ' + unit + ' of target ' + row.target + ' ' + unit + ' (' + pct + '%)';
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: { grid: { color: CHART_GRID }, ticks: { color: CHART_TEXT, callback: v => v + '%' } },
+                        x: { grid: { display: false }, ticks: { color: CHART_TEXT } }
+                    }
+                }
+            });
+        }
+
+        function renderCompareBarChart(totals, targets) {
+            const units = ['kcal', 'g', 'g', 'g', 'g'];
+            const labels = ['Calories', 'Protein', 'Carbs', 'Fat', 'Fibre'];
+            const keys = ['calories', 'protein', 'carbs', 'fat', 'fiber'];
+            const targetByKey = {
+                calories: targets.calories,
+                protein: targets.protein,
+                carbs: null,
+                fat: null,
+                fiber: targets.fiber
+            };
+            const actualData = keys.map(k => Number(totals[k]) || 0);
+            const targetData = keys.map(k => targetByKey[k]);
+            const ctx = document.getElementById('compareBarChart').getContext('2d');
+            if (compareBarChartInstance) compareBarChartInstance.destroy();
+            compareBarChartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [
+                        {
+                            label: 'Actual (today, cumulative)',
+                            data: actualData,
+                            backgroundColor: 'rgba(16,185,129,0.85)',
+                            borderColor: '#10B981',
+                            borderWidth: 1,
+                            borderRadius: 6
+                        },
+                        {
+                            label: 'Ideal (personalized target)',
+                            data: targetData,
+                            backgroundColor: 'rgba(59,130,246,0.85)',
+                            borderColor: '#3B82F6',
+                            borderWidth: 1,
+                            borderRadius: 6
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { labels: { color: CHART_TEXT, usePointStyle: true } },
+                        tooltip: {
+                            callbacks: {
+                                label: function (context) {
+                                    const idx = context.dataIndex;
+                                    const unit = units[idx];
+                                    if (context.datasetIndex === 0) {
+                                        return 'Actual: ' + actualData[idx] + ' ' + unit;
+                                    }
+                                    const target = targetData[idx];
+                                    if (target === null || target === undefined) {
+                                        return 'No personalized target available for this nutrient';
+                                    }
+                                    const actual = actualData[idx];
+                                    const diff = actual - target;
+                                    const gapWord = diff < 0 ? 'deficit' : 'excess';
+                                    return 'Target: ' + target + ' ' + unit + ' — ' + Math.abs(diff).toFixed(1) + ' ' + unit + ' ' + gapWord;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: { grid: { color: CHART_GRID }, ticks: { color: CHART_TEXT } },
+                        x: { grid: { display: false }, ticks: { color: CHART_TEXT } }
+                    }
+                }
+            });
+        }
+
+        async function analyzeMeal() {
+            const payload = {
+                meal_text: document.getElementById('mealInput').value,
+                meal_type: document.getElementById('mealType').value,
+                height: document.getElementById('height').value,
+                weight: document.getElementById('weight').value,
+                age: document.getElementById('age').value,
+                gender: document.getElementById('gender').value
+            };
+
+            const res = await fetch('/api/analyze-meal', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(payload)
+            });
+
+            const data = await res.json();
+
+            if (!res.ok) {
+                const detail = Array.isArray(data.errors) ? data.errors.join(' ') : (data.message || 'Please check your inputs and try again.');
+                document.getElementById('nudgeTitle').innerText = '⚠️ Invalid Input';
+                document.getElementById('nudgeMessage').innerText = detail;
+                document.getElementById('nudgeTag').innerText = 'Error';
+                return;
+            }
+
+            const metrics = data.metrics;
+            const targets = data.targets;
+            latestHistory = Array.isArray(data.history) ? data.history : [];
+
+            // Summary tiles and gauge
+            setText('starRating', data.rating);
+            setText('qualityLabel', data.quality_label);
+            setText('bmiValue', targets.bmi);
+            setText('digestionTime', data.digestion_time_hours);
+            renderStars(data.rating);
+            renderBalanceGauge(data.rating);
+
+            document.getElementById('nudgeTitle').innerText = data.nudge.title;
+            document.getElementById('nudgeMessage').innerText = data.nudge.message;
+            document.getElementById('nudgeTag').innerText = data.nudge.tag;
+
+            // Calorie ring
+            renderCalorieRing(metrics, targets);
+
+            // Nutrition cards
+            setText('proteinValue', metrics.protein);
+            setText('carbsValue', metrics.carbs);
+            setText('fatValue', metrics.fat);
+            setText('fiberValue', metrics.fiber);
+
+            const macroGramsTotal = (metrics.protein || 0) + (metrics.carbs || 0) + (metrics.fat || 0);
+            const proPct = pctOf(metrics.protein, targets.target_protein);
+            const fibPct = pctOf(metrics.fiber, targets.target_fiber);
+            setBar('proteinBar', proPct === null ? 0 : proPct);
+            setBar('fiberBar', fibPct === null ? 0 : fibPct);
+            setBar('carbsBar', macroGramsTotal > 0 ? (metrics.carbs / macroGramsTotal) * 100 : 0);
+            setBar('fatBar', macroGramsTotal > 0 ? (metrics.fat / macroGramsTotal) * 100 : 0);
+            setText('proteinBarLabel', targets.target_protein ? 'target: ' + targets.target_protein + ' g' : '% of personalized target');
+            setText('fiberBarLabel', targets.target_fiber ? 'target: ' + targets.target_fiber + ' g' : '% of personalized target');
+
+            // Gap analysis + meal cards + tabs
+            renderGapAnalysis(metrics, targets);
+            renderMealCards(latestHistory);
+            showAnalytics(currentAnalyticsPeriod);
+            updateHydration();
+
+            // Recommendations (safe DOM)
+            const recList = document.getElementById('recommendationsList');
+            recList.innerHTML = '';
+            data.recommendations.forEach(r => {
+                const li = document.createElement('li');
+                li.className = 'flex items-start gap-3 bg-surface-raised/60 border border-slate-700/50 rounded-xl px-4 py-3 text-slate-300';
+                const icon = document.createElement('i');
+                icon.className = 'fa-solid fa-circle-check text-accent-soft mt-0.5';
+                const span = document.createElement('span');
+                span.textContent = r;
+                li.appendChild(icon);
+                li.appendChild(span);
+                recList.appendChild(li);
+            });
+
+            // Macro doughnut
+            const macroCtx = document.getElementById('macroChart').getContext('2d');
+            if (macroChartInstance) macroChartInstance.destroy();
+            macroChartInstance = new Chart(macroCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Protein (g)', 'Carbs (g)', 'Fat (g)'],
+                    datasets: [{
+                        data: [metrics.protein, metrics.carbs, metrics.fat],
+                        backgroundColor: ['rgba(16,185,129,0.85)', 'rgba(245,158,11,0.8)', 'rgba(244,63,94,0.8)'],
+                        borderColor: '#0B1220',
+                        borderWidth: 3
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { position: 'bottom', labels: { color: CHART_TEXT, usePointStyle: true } } }
+                }
+            });
+
+            // History trend chart refreshes from persisted storage for the selected range.
+
+            // Nutrition comparison charts — daily cumulative vs personalized daily targets
+            const dailyTotals = data.daily_totals || metrics;
+            const dailyTargets = data.daily_targets || {
+                calories: targets.target_calories_daily || targets.target_calories,
+                protein: targets.target_protein_daily || targets.target_protein,
+                fiber: targets.target_fiber_daily || targets.target_fiber
+            };
+            lastComparison = { totals: dailyTotals, targets: dailyTargets };
+            document.getElementById('compareLineNote').classList.add('hidden');
+            document.getElementById('compareBarNote').classList.add('hidden');
+            renderCompareChart(dailyTotals, dailyTargets);
+            renderCompareBarChart(dailyTotals, dailyTargets);
+        }
+
+        async function sendChatMessage() {
+            const input = document.getElementById('chatInput');
+            const msg = input.value.trim();
+            if (!msg) return;
+
+            appendChatMessage(msg, 'bg-surface-raised border border-slate-600/60 text-slate-100 p-3 rounded-xl rounded-tr-sm max-w-[85%] ml-auto');
+            input.value = '';
+
+            const res = await fetch('/api/chat', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ message: msg })
+            });
+            const data = await res.json();
+
+            if (!res.ok) {
+                appendChatMessage(data.message || 'Invalid request. Please rephrase and try again.', 'bg-surface-raised border border-slate-600/60 text-slate-100 p-3 rounded-xl rounded-tl-sm max-w-[85%]');
+                return;
+            }
+
+            appendChatMessage(data.response, 'bg-surface-raised border border-slate-600/60 text-slate-100 p-3 rounded-xl rounded-tl-sm max-w-[85%]');
+        }
+
+        // ---- Dynamic hydration tracking ----
+        function hydrationLitres(ml) {
+            return (Number(ml) / 1000).toFixed(2) + ' L';
+        }
+
+        function renderHydration(h) {
+            const food = document.getElementById('hydrationFood');
+            const drink = document.getElementById('hydrationDrink');
+            const total = document.getElementById('hydrationTotal');
+            const remaining = document.getElementById('hydrationRemaining');
+            const bar = document.getElementById('hydrationBar');
+            const note = document.getElementById('hydrationNote');
+            const logsList = document.getElementById('hydrationLogsList');
+
+            logsList.innerHTML = '';
+            if (!h) {
+                food.textContent = 'Unavailable';
+                drink.textContent = 'Unavailable';
+                total.textContent = '—';
+                remaining.textContent = 'Hydration storage unavailable right now.';
+                note.textContent = 'Water logging requires the persisted history database.';
+                return;
+            }
+            food.textContent = h.food_water_available ? hydrationLitres(h.food_ml) : 'Unavailable';
+            drink.textContent = hydrationLitres(h.drink_ml);
+            total.textContent = hydrationLitres(h.total_ml);
+            remaining.textContent = 'Target: ' + hydrationLitres(h.target_ml) + ' daily — remaining '
+                + hydrationLitres(h.remaining_ml) + ' ('
+                + Math.min(100, Math.round((h.total_ml / h.target_ml) * 100)) + '% of target).';
+            bar.style.width = Math.max(0, Math.min(100, (h.total_ml / h.target_ml) * 100)) + '%';
+
+            (h.drink_logs || []).forEach(log => {
+                const row = document.createElement('div');
+                row.className = 'flex items-center justify-between gap-2 bg-surface-raised/60 border border-slate-700/50 rounded-lg px-2.5 py-1.5 text-[11px]';
+                const label = document.createElement('span');
+                label.className = 'text-slate-400';
+                label.textContent = String(log.created_at || '').slice(11, 16) + ' · ' + log.amount_ml + ' ml';
+                const del = document.createElement('button');
+                del.className = 'text-slate-500 hover:text-rose-300 transition';
+                del.textContent = '✕';
+                del.title = 'Delete this water entry';
+                del.addEventListener('click', () => deleteWaterLog(log.id));
+                row.appendChild(label);
+                row.appendChild(del);
+                logsList.appendChild(row);
+            });
+
+            const parts = [];
+            if (h.meals_without_water > 0) {
+                parts.push(h.meals_without_water + ' stored meal(s) have no water value and display as Unavailable, never zero.');
+            }
+            if (h.source && h.source !== 'sqlite') {
+                parts.push('Source: ' + h.source + '.');
+            }
+            note.textContent = parts.join(' ');
+        }
+
+        async function updateHydration() {
+            let data = null;
+            try {
+                const res = await fetch('/api/hydration');
+                data = await res.json();
+            } catch (err) {
+                data = null;
+            }
+            renderHydration(data && data.hydration ? data.hydration : null);
+        }
+
+        async function logWater(amount) {
+            try {
+                const res = await fetch('/api/water-log', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ amount_ml: amount })
+                });
+                const data = await res.json();
+                if (res.ok && data.hydration) renderHydration(data.hydration);
+                else renderHydration(null);
+            } catch (err) {
+                renderHydration(null);
+            }
+        }
+
+        async function logWaterCustom() {
+            const input = document.getElementById('hydrationCustomInput');
+            const value = Number(input.value);
+            if (!Number.isFinite(value) || value < 1 || value > 5000) {
+                document.getElementById('hydrationNote').textContent = 'Enter a custom amount between 1 and 5000 ml.';
+                return;
+            }
+            input.value = '';
+            await logWater(value);
+        }
+
+        async function deleteWaterLog(logId) {
+            try {
+                const res = await fetch('/api/water-log/' + logId, { method: 'DELETE' });
+                const data = await res.json();
+                if (res.ok && data.hydration) renderHydration(data.hydration);
+                else await updateHydration();
+            } catch (err) {
+                await updateHydration();
+            }
+        }
+
+        // ---- Smart Meal Suggestions ----
+        let currentSuggestionTab = 'Breakfast';
+        const suggestionSeeds = { Breakfast: 0, Lunch: 0, Dinner: 0, Snack: 0 };
+
+        function selectSuggestionTab(mealType) {
+            currentSuggestionTab = mealType;
+            ['Breakfast', 'Lunch', 'Dinner', 'Snack'].forEach(t => {
+                document.getElementById('suggTab' + t).setAttribute('aria-selected', String(t === mealType));
+            });
+            loadSuggestions(mealType);
+        }
+
+        async function loadSuggestions(mealType) {
+            const grid = document.getElementById('suggestionsGrid');
+            grid.innerHTML = '';
+            const loading = document.createElement('div');
+            loading.className = 'card card-enter p-6 text-xs text-slate-500';
+            loading.textContent = 'Loading suggestions…';
+            grid.appendChild(loading);
+
+            let data = null;
+            let errorText = null;
+            try {
+                const res = await fetch('/api/suggestions?meal_type=' + encodeURIComponent(mealType)
+                    + '&seed=' + suggestionSeeds[mealType]);
+                data = await res.json();
+                if (!res.ok) errorText = (data && (data.message || (Array.isArray(data.errors) ? data.errors.join(' ') : null))) || 'request failed';
+            } catch (err) {
+                errorText = 'request failed';
+            }
+
+            grid.innerHTML = '';
+            if (!data || errorText || !Array.isArray(data.suggestions) || !data.suggestions.length) {
+                const empty = document.createElement('div');
+                empty.className = 'card card-enter p-6 text-xs text-slate-500';
+                empty.textContent = errorText
+                    ? ('Suggestions unavailable: ' + errorText)
+                    : 'No dataset-verified suggestions available for this meal type yet.';
+                grid.appendChild(empty);
+                return;
+            }
+
+            data.suggestions.forEach(s => grid.appendChild(buildSuggestionCard(s)));
+        }
+
+        function suggestionChip(label, value) {
+            const chip = document.createElement('span');
+            chip.className = 'text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-surface-raised/70 border border-slate-700/60 text-slate-300';
+            chip.textContent = label + ': ' + value;
+            return chip;
+        }
+
+        function buildSuggestionCard(s) {
+            const card = document.createElement('div');
+            card.className = 'card card-enter p-6 flex flex-col gap-4';
+
+            const head = document.createElement('div');
+            head.className = 'flex items-start justify-between gap-3';
+            const name = document.createElement('h3');
+            name.className = 'text-sm font-bold text-white leading-snug';
+            name.textContent = s.name;
+            const badge = document.createElement('span');
+            badge.className = 'text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-300 shrink-0';
+            badge.textContent = s.badge;
+            head.appendChild(name);
+            head.appendChild(badge);
+
+            const chips = document.createElement('div');
+            chips.className = 'flex flex-wrap gap-2';
+            chips.appendChild(suggestionChip('kcal', s.estimated.calories));
+            chips.appendChild(suggestionChip('Protein', (s.estimated.protein) + 'g'));
+            chips.appendChild(suggestionChip('Carbs', (s.estimated.carbs) + 'g'));
+            chips.appendChild(suggestionChip('Fat', (s.estimated.fat) + 'g'));
+            chips.appendChild(suggestionChip('Fibre', (s.estimated.fiber) + 'g'));
+
+            const why = document.createElement('p');
+            why.className = 'text-[11px] text-slate-400 leading-relaxed';
+            why.textContent = s.why;
+
+            const contrib = document.createElement('p');
+            contrib.className = 'text-[11px] text-accent-soft';
+            const c = s.nutritional_contribution || {};
+            contrib.textContent = 'Estimated contribution: '
+                + (c.calories_pct_of_remaining === null || c.calories_pct_of_remaining === undefined ? 'n/a' : c.calories_pct_of_remaining + '% of remaining calories')
+                + ', protein ' + (c.protein_g_of_remaining || 0) + 'g and fibre ' + (c.fiber_g_of_remaining || 0) + 'g of remaining targets.';
+
+            const details = document.createElement('div');
+            details.className = 'hidden space-y-2';
+            const detailList = document.createElement('ul');
+            detailList.className = 'space-y-1.5';
+            (s.ingredients || []).forEach(ing => {
+                const li = document.createElement('li');
+                li.className = 'text-[11px] text-slate-400 flex flex-col gap-0.5';
+                const main = document.createElement('span');
+                main.textContent = ing.quantity + (ing.unit === 'pcs' ? ' pcs ' : 'g ') + ing.food
+                    + ' (' + (ing.grams === null || ing.grams === undefined ? 'piece weight unavailable' : ing.grams + 'g') + ')';
+                li.appendChild(main);
+                if (ing.approximate || ing.requires_confirmation || ing.note) {
+                    const flag = document.createElement('span');
+                    flag.className = 'text-[10px] ' + (ing.requires_confirmation ? 'text-amber-300' : 'text-slate-500');
+                    flag.textContent = (ing.requires_confirmation ? '[confirmation-required substitute] ' : (ing.approximate ? '[approximate] ' : ''))
+                        + (ing.note || '');
+                    li.appendChild(flag);
+                }
+                detailList.appendChild(li);
+            });
+            details.appendChild(detailList);
+            if (Array.isArray(s.unknown_nutrients) && s.unknown_nutrients.length) {
+                const unknownNote = document.createElement('p');
+                unknownNote.className = 'text-[10px] text-slate-500';
+                unknownNote.textContent = 'Unknown (not reported by USDA, never counted as zero): ' + s.unknown_nutrients.join(', ');
+                details.appendChild(unknownNote);
+            }
+
+            const actions = document.createElement('div');
+            actions.className = 'flex gap-2 mt-auto';
+            const detailsBtn = document.createElement('button');
+            detailsBtn.className = 'flex-1 text-xs font-semibold px-3 py-2 rounded-xl border border-slate-700/70 bg-surface-raised text-slate-300 hover:text-accent-soft transition';
+            detailsBtn.textContent = 'View Details';
+            detailsBtn.addEventListener('click', () => {
+                const hidden = details.classList.toggle('hidden');
+                detailsBtn.textContent = hidden ? 'View Details' : 'Hide Details';
+            });
+            const useBtn = document.createElement('button');
+            useBtn.className = 'flex-1 text-xs font-bold px-3 py-2 rounded-xl bg-gradient-to-r from-accent-deep to-accent text-charcoal-deep hover:shadow-glow transition';
+            useBtn.textContent = 'Use This Meal';
+            useBtn.addEventListener('click', () => useSuggestedMeal(s));
+            actions.appendChild(detailsBtn);
+            actions.appendChild(useBtn);
+
+            card.appendChild(head);
+            card.appendChild(chips);
+            card.appendChild(why);
+            card.appendChild(contrib);
+            card.appendChild(details);
+            card.appendChild(actions);
+            return card;
+        }
+
+        function useSuggestedMeal(s) {
+            const parts = (s.ingredients || []).map(ing => {
+                if (ing.unit === 'pcs') return ing.quantity + ' pcs ' + ing.input_name;
+                return ing.quantity + 'g ' + ing.input_name;
+            });
+            document.getElementById('mealInput').value = parts.join(', ');
+            const select = document.getElementById('mealType');
+            select.value = s.meal_type || currentSuggestionTab || 'Lunch';
+            suggestionSeeds[select.value] = (suggestionSeeds[select.value] || 0) + 1;
+            document.getElementById('view-analyzer').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Sidebar navigation behaviour
+        (function initNav() {
+            const links = Array.from(document.querySelectorAll('#sideNav a[data-section]'));
+            const titles = {
+                'view-dashboard': 'Dashboard',
+                'view-analyzer': 'Meal Analyzer',
+                'view-suggestions': 'Meal Suggestions',
+                'view-insights': 'Nutrition Insights',
+                'view-comparison': 'Nutrition Comparison',
+                'view-history': 'History & Analytics'
+            };
+            links.forEach(link => {
+                link.addEventListener('click', () => {
+                    links.forEach(l => l.removeAttribute('aria-current'));
+                    link.setAttribute('aria-current', 'page');
+                    const section = link.getAttribute('data-section');
+                    if (titles[section]) document.getElementById('pageTitle').innerText = titles[section];
+                    closeSidebar();
+                });
+            });
+        })();
+
+        // Initial honest empty-state charts (no fake values)
+        document.addEventListener('DOMContentLoaded', () => {
+            const emptyRingCtx = document.getElementById('calorieRing').getContext('2d');
+            calorieRingInstance = new Chart(emptyRingCtx, {
+                type: 'doughnut',
+                data: { datasets: [{ data: [0, 100], backgroundColor: ['rgba(16,185,129,0)', 'rgba(148,163,184,0.14)'], borderWidth: 0, cutout: '82%' }] },
+                options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { enabled: false } } }
+            });
+            const emptyGaugeCtx = document.getElementById('balanceGauge').getContext('2d');
+            gaugeInstance = new Chart(emptyGaugeCtx, {
+                type: 'doughnut',
+                data: { datasets: [{ data: [0, 5], backgroundColor: ['rgba(16,185,129,0)', 'rgba(148,163,184,0.14)'], borderWidth: 0, cutout: '78%', circumference: 180, rotation: 270 }] },
+                options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { enabled: false } } }
+            });
+            const emptyBarCtx = document.getElementById('compareBarChart').getContext('2d');
+            compareBarChartInstance = new Chart(emptyBarCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Calories', 'Protein', 'Carbs', 'Fat', 'Fibre'],
+                    datasets: [
+                        { label: 'Actual (today, cumulative)', data: [0, 0, 0, 0, 0], backgroundColor: 'rgba(16,185,129,0.35)', borderRadius: 6 },
+                        { label: 'Ideal (personalized target)', data: [null, null, null, null, null], backgroundColor: 'rgba(59,130,246,0.35)', borderRadius: 6 }
+                    ]
+                },
+                options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { labels: { color: CHART_TEXT, usePointStyle: true } } }, scales: { y: { grid: { color: CHART_GRID }, ticks: { color: CHART_TEXT } }, x: { grid: { display: false }, ticks: { color: CHART_TEXT } } } }
+            });
+            // Hydrate meal cards from persisted daily history (real records only).
+            fetch('/api/history?range=daily')
+                .then(r => r.json())
+                .then(d => {
+                    if (Array.isArray(d.history)) {
+                        latestHistory = d.history;
+                        renderMealCards(latestHistory);
+                    }
+                })
+                .catch(() => {});
+            // Load suggestions for the default tab (Breakfast) on first visit.
+            selectSuggestionTab('Breakfast');
+            updateHydration();
+            showAnalytics('daily');
+        });
+    </script>
+</body>
+</html>
